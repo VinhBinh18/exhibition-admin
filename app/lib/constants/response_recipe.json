@@ -1,0 +1,63 @@
+[
+    {
+      "recipe_code": "RECIPE/3149",
+      "recipe_id": 14056,
+      "recipe_version": 8,
+      "materials": [
+        {
+          "recipewfxstep_id": 1,
+          "process_id": 775005624,
+          "materialdetail": [
+            {
+              "recipewfxdetail_id": 1,
+              "material_id": 7750048
+            },
+            {
+              "recipewfxdetail_id": 1,
+              "material_id": 7750060
+            },
+            {
+              "recipewfxdetail_id": 1,
+              "material_id": 77500190
+            },
+            {
+              "recipewfxdetail_id": 1,
+              "material_id": 7750049
+            },
+            {
+              "recipewfxdetail_id": 1,
+              "material_id": 77500178
+            },
+            {
+              "recipewfxdetail_id": 1,
+              "material_id": 77500112
+            },
+            {
+              "recipewfxdetail_id": 1,
+              "material_id": 77500119
+            },
+            {
+              "recipewfxdetail_id": 1,
+              "material_id": 7750088254
+            },
+            {
+              "recipewfxdetail_id": 1,
+              "material_id": 77500191
+            },
+            {
+              "recipewfxdetail_id": 1,
+              "material_id": 7750085819
+            },
+            {
+              "recipewfxdetail_id": 1,
+              "material_id": 7750046
+            },
+            {
+              "recipewfxdetail_id": 1,
+              "material_id": 77500160004
+            }
+          ]
+        }
+      ]
+    }
+  ]

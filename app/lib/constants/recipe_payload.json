@@ -1,0 +1,409 @@
+{
+    "header": {
+      "recipe_code": null,
+      "recipegroup_id": 4, 
+      "recipegroupname": "",
+      "recipedescription": "RECIPE WHITE DH07-26", 
+      "validityfromdate": "2026-05-29",
+      "validitytodate": "2026-07-30", 
+      "color": "WHITE-001", 
+      "size": "100-31CM", 
+      "shade": "", 
+      "sampleweight": 1, 
+      "sampleweight_uom": "KG", 
+      "liquorratio": 7, 
+      "remarks": ""
+    },
+    "headerView": {
+      "liquorRatio": 7,
+      "batchWeight": 100, 
+      "program": "", 
+      "batchNo": "",
+      "remarks": "",
+      "shade": "",
+      "validToDate": "2026-07-30T19:00:00.000Z", 
+      "validFromDate": "2026-05-29T09:00:00.000Z", 
+      "volume": 700, 
+      "size": [
+        {
+          "SizeID": 7750021220, 
+          "SizeCode": "100-31CM", 
+          "SizeName": "100-31CM" 
+        },
+        {
+          "SizeID": 7750021221, 
+          "SizeCode": "110-33CM", 
+          "SizeName": "110-33CM" 
+        },
+        {
+          "SizeID": 7750021222, 
+          "SizeCode": "120-35CM", 
+          "SizeName": "120-35CM" 
+        },
+        {
+          "SizeID": 7750021223, 
+          "SizeCode": "130-37CM", 
+          "SizeName": "130-37CM" 
+        },
+        {
+          "SizeID": 7750021241,
+          "SizeCode": "140-40CM",
+          "SizeName": "140-40CM"
+        },
+        {
+          "SizeID": 7750021225,
+          "SizeCode": "150-43CM",
+          "SizeName": "150-43CM"
+        },
+        {
+          "SizeID": 7750021226,
+          "SizeCode": "160-46CM",
+          "SizeName": "160-46CM"
+        },
+        {
+          "SizeID": 7750016551,
+          "SizeCode": "WM",
+          "SizeName": "WM"
+        },
+        {
+          "SizeID": 7750016552,
+          "SizeCode": "WL",
+          "SizeName": "WL"
+        },
+        {
+          "SizeID": 775001339,
+          "SizeCode": "XS",
+          "SizeName": "XS"
+        },
+        {
+          "SizeID": 7750019191,
+          "SizeCode": "S-49CM",
+          "SizeName": "S-49CM"
+        },
+        {
+          "SizeID": 7750019192,
+          "SizeCode": "M-52CM",
+          "SizeName": "M-52CM"
+        },
+        {
+          "SizeID": 7750019193,
+          "SizeCode": "L-55CM",
+          "SizeName": "L-55CM"
+        },
+        {
+          "SizeID": 7750019197,
+          "SizeCode": "XL-58CM",
+          "SizeName": "XL-58CM"
+        },
+        {
+          "SizeID": 7750019207,
+          "SizeCode": "2XL-61CM",
+          "SizeName": "2XL-61CM"
+        },
+        {
+          "SizeID": 7750029801,
+          "SizeCode": "3XL-64CM",
+          "SizeName": "3XL-64CM"
+        },
+        {
+          "SizeID": 7750029802,
+          "SizeCode": "4XL-67CM",
+          "SizeName": "4XL-67CM"
+        },
+        {
+          "SizeID": 7750024044,
+          "SizeCode": "5XL-70CM",
+          "SizeName": "5XL-70CM"
+        }
+      ],
+      "color": [
+        {
+          "ColorID": 7750042495,
+          "ColorCode": "WHITE-001",
+          "ColorName": "WHITE-001"
+        }
+      ],
+      "uom": "uom.kg", 
+      "recipeCode": "RECIPE/10133", 
+      "recipeGroupName": "", 
+      "recipeGroupCode": "", 
+      "recipeDescription": "RECIPE WHITE DH07-26", 
+      "colorDisplay": "WHITE-001 (WHITE-001)", 
+      "sizeDisplay": "100-31CM, 110-33CM, 120-35CM, 130-37CM, 140-40CM, 150-43CM, 160-46CM, WM, WL, XS, S-49CM, M-52CM, L-55CM, XL-58CM, 2XL-61CM, 3XL-64CM, 4XL-67CM, 5XL-70CM", 
+      "coneKg": 0,
+      "totalYarn1": "",
+      "totalYarn2": "",
+      "totalYarn3": "",
+      "yarnCount1": "",
+      "yarnCount2": "",
+      "yarnCount3": "",
+      "coefficientConversionToTon": null,
+      "fabricWeightMet": null,
+      "cycleTime": null,
+      "pumpPressure": null,
+      "winchSpeed": null,
+      "isValid": true,
+      "pickUp": null
+    },
+    "flexfield": "null",
+    "materials": [
+      {
+        "process_id": "77500323983", 
+        "recipewfxstep_id": 1, 
+        "ArticleName": "DYEING", 
+        "GTASProcess_ID": "049E9140-148E-41BF-A5C0-6D388D5C7AE7", 
+        "operationid_list": [
+          {
+            "operation_id": 10 
+          }
+        ],
+        "suboperationid_list": [
+          {
+            "suboperation_id": 10 
+          }
+        ],
+        "machinesubcategory_id": "77500689", 
+        "temperature": 110, 
+        "timevalue": 80, 
+        "timeunit": "min", 
+        "materialdetail": [
+          {
+            "material_id": "77500172751", 
+            "recipewfxdetail_id": 0, 
+            "consumptiontypecode": "FixedQuantity", 
+            "consumption": 0.0075, 
+            "ratio": 7, 
+            "uom": "KG", 
+            "supplier_code": "78187", 
+            "currency_code": "VND", 
+            "rate": 19500, 
+            "purchase_officer": 7597 
+          },
+          {
+            "material_id": "77500172757",
+            "recipewfxdetail_id": 0,
+            "consumptiontypecode": "FixedQuantity",
+            "consumption": 0.0075,
+            "ratio": 7,
+            "uom": "KG",
+            "supplier_code": "78187",
+            "currency_code": "VND",
+            "rate": 37500,
+            "purchase_officer": 7597
+          },
+          {
+            "material_id": "77500172774",
+            "recipewfxdetail_id": 0,
+            "consumptiontypecode": "FixedQuantity",
+            "consumption": 0.009,
+            "ratio": 7,
+            "uom": "KG",
+            "supplier_code": "77931",
+            "currency_code": "VND",
+            "rate": 38000,
+            "purchase_officer": 7597
+          },
+          {
+            "material_id": "77500357296",
+            "recipewfxdetail_id": 0,
+            "consumptiontypecode": "FixedQuantity",
+            "consumption": 0.012,
+            "ratio": 7,
+            "uom": "KG",
+            "supplier_code": "86752",
+            "currency_code": "VND",
+            "rate": 17500,
+            "purchase_officer": 7597
+          },
+          {
+            "material_id": "77500359284",
+            "recipewfxdetail_id": 0,
+            "consumptiontypecode": "FixedQuantity",
+            "consumption": 0.0677,
+            "ratio": 7,
+            "uom": "KG",
+            "supplier_code": "86752",
+            "currency_code": "VND",
+            "rate": 10300,
+            "purchase_officer": 7597
+          }
+        ]
+      },
+      {
+        "process_id": "77500323983",
+        "recipewfxstep_id": 2,
+        "ArticleName": "DYEING",
+        "GTASProcess_ID": "049E9140-148E-41BF-A5C0-6D388D5C7AE7",
+        "operationid_list": [
+          {
+            "operation_id": 10
+          }
+        ],
+        "suboperationid_list": [
+          {
+            "suboperation_id": 10
+          }
+        ],
+        "machinesubcategory_id": "77500689",
+        "temperature": 70,
+        "timevalue": 10,
+        "timeunit": "min",
+        "materialdetail": [
+          {
+            "material_id": "77500172765",
+            "recipewfxdetail_id": 0,
+            "consumptiontypecode": "FixedQuantity",
+            "consumption": 0.0113,
+            "ratio": 7,
+            "uom": "KG",
+            "supplier_code": "78187",
+            "currency_code": "VND",
+            "rate": 21000,
+            "purchase_officer": 7597
+          }
+        ]
+      },
+      {
+        "process_id": "77500323983",
+        "recipewfxstep_id": 3,
+        "ArticleName": "DYEING",
+        "GTASProcess_ID": "049E9140-148E-41BF-A5C0-6D388D5C7AE7",
+        "operationid_list": [
+          {
+            "operation_id": 10
+          }
+        ],
+        "suboperationid_list": [
+          {
+            "suboperation_id": 10
+          }
+        ],
+        "machinesubcategory_id": "77500689",
+        "temperature": 60,
+        "timevalue": 25,
+        "timeunit": "min",
+        "materialdetail": [
+          {
+            "material_id": "77500224468",
+            "recipewfxdetail_id": 0,
+            "consumptiontypecode": "FixedQuantity",
+            "consumption": 0.0064,
+            "ratio": 7,
+            "uom": "KG",
+            "supplier_code": "84289",
+            "currency_code": "VND",
+            "rate": 107000,
+            "purchase_officer": 7597
+          },
+          {
+            "material_id": "77500172751",
+            "recipewfxdetail_id": 0,
+            "consumptiontypecode": "FixedQuantity",
+            "consumption": 0.0075,
+            "ratio": 7,
+            "uom": "KG",
+            "supplier_code": "78187",
+            "currency_code": "VND",
+            "rate": 19500,
+            "purchase_officer": 7597
+          },
+          {
+            "material_id": "77500172757",
+            "recipewfxdetail_id": 0,
+            "consumptiontypecode": "FixedQuantity",
+            "consumption": 0.0075,
+            "ratio": 7,
+            "uom": "KG",
+            "supplier_code": "78187",
+            "currency_code": "VND",
+            "rate": 37500,
+            "purchase_officer": 7597
+          },
+          {
+            "material_id": "77500357097",
+            "recipewfxdetail_id": 0,
+            "consumptiontypecode": "FixedQuantity",
+            "consumption": 0.0376,
+            "ratio": 7,
+            "uom": "KG",
+            "supplier_code": "86752",
+            "currency_code": "VND",
+            "rate": 2800,
+            "purchase_officer": 7597
+          }
+        ]
+      },
+      {
+        "process_id": "77500323983",
+        "recipewfxstep_id": 4,
+        "ArticleName": "DYEING",
+        "GTASProcess_ID": "049E9140-148E-41BF-A5C0-6D388D5C7AE7",
+        "operationid_list": [
+          {
+            "operation_id": 10
+          }
+        ],
+        "suboperationid_list": [
+          {
+            "suboperation_id": 10
+          }
+        ],
+        "machinesubcategory_id": "77500689",
+        "temperature": 40,
+        "timevalue": 5,
+        "timeunit": "min",
+        "materialdetail": [
+          {
+            "material_id": "77500172323",
+            "recipewfxdetail_id": 0,
+            "consumptiontypecode": "FixedQuantity",
+            "consumption": 0.0019,
+            "ratio": 7,
+            "uom": "KG",
+            "supplier_code": "78944",
+            "currency_code": "VND",
+            "rate": 25000,
+            "purchase_officer": 7597
+          }
+        ]
+      },
+      {
+        "process_id": "77500323983",
+        "recipewfxstep_id": 5,
+        "ArticleName": "DYEING",
+        "GTASProcess_ID": "049E9140-148E-41BF-A5C0-6D388D5C7AE7",
+        "operationid_list": [
+          {
+            "operation_id": 10
+          }
+        ],
+        "suboperationid_list": [
+          {
+            "suboperation_id": 10
+          }
+        ],
+        "machinesubcategory_id": "77500689",
+        "temperature": 50,
+        "timevalue": 20,
+        "timeunit": "min",
+        "materialdetail": [
+          {
+            "material_id": "77500172779",
+            "recipewfxdetail_id": 0,
+            "consumptiontypecode": "FixedQuantity",
+            "consumption": 0.0215,
+            "ratio": 7,
+            "uom": "KG",
+            "supplier_code": "77957",
+            "currency_code": "VND",
+            "rate": 63000,
+            "purchase_officer": 7597
+          }
+        ]
+      }
+    ],
+    "waterdetail": { 
+      "wateruom": "LTR", 
+      "waterrate": "0" 
+    }
+  }

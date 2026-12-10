@@ -1,0 +1,113 @@
+default:
+  tags:
+    - "132-fe"
+
+variables:
+  TAG_LATEST: $CI_REGISTRY_IMAGE/$CI_COMMIT_REF_NAME:latest
+  TAG_COMMIT: $CI_REGISTRY_IMAGE/$CI_COMMIT_REF_NAME:$CI_COMMIT_SHORT_SHA
+  CONTAINER_NAME: $CI_PROJECT_NAME-$CI_COMMIT_BRANCH
+  CONFIG_FOLDER: docker-compose/$CONTAINER_NAME
+  SERVER_FOLDER: E:/react-app/$CI_PROJECT_NAME-$CI_COMMIT_BRANCH
+
+stages:
+  - build
+  - deploy
+
+cache:
+  paths:
+    - node_modules/
+
+docker:
+  stage: build
+  image: docker:27.5.1-cli
+  variables:
+    MY_ENV: production
+    DOCKERFILE_PATH: ./Dockerfile
+    DOCKER_HOST: tcp://docker:2375
+    DOCKER_DRIVER: overlay2
+    DOCKER_TLS_CERTDIR: ""
+  services:
+    - docker:27.5.1-dind
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "main"'
+      variables:
+        MY_ENV: "production"
+      when: manual
+    - if: '$CI_COMMIT_BRANCH == "staging"'
+      variables:
+        MY_ENV: "staging"
+      when: manual
+    - if: '$CI_COMMIT_BRANCH == "test"'
+      variables:
+        MY_ENV: "test"
+      when: always
+    - when: never
+  # only:
+  #   - main
+  #   - deployment
+  before_script:
+    # - ping -c 4 $CI_REGISTRY
+    # - ping -c 4 gitlab.ppj-international.com
+    - df
+    - cat /etc/resolv.conf
+    - cat /etc/hosts
+    - export NODE_ENV=$MY_ENV
+    # - cp .env.$MY_ENV .env
+    # - unset DOCKER_HOST
+  script:
+    - sleep 3 && docker info
+    - echo "$CI_REGISTRY_PASSWORD" | docker login $CI_REGISTRY -u $CI_REGISTRY_USER --password-stdin
+    - docker pull $TAG_LATEST || true
+    - docker build  --build-arg NODE_ENV=$MY_ENV --cache-from $TAG_LATEST -f $DOCKERFILE_PATH --tag "$TAG_LATEST" --tag "$TAG_COMMIT" . 
+    - docker push "$TAG_LATEST"
+    - docker push "$TAG_COMMIT"
+  after_script:
+    - docker logout $CI_REGISTRY
+  when: manual
+
+deploy:
+  stage: deploy
+  image: ubuntu:22.04
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "main"'
+      variables:
+        MY_ENV: "production"
+        DOMAIN_NAME: $DOMAIN_NAME_LIVE
+      when: manual
+    - if: '$CI_COMMIT_BRANCH == "staging"'
+      variables:
+        MY_ENV: "staging"
+      when: manual
+    - if: '$CI_COMMIT_BRANCH == "test"'
+      variables:
+        MY_ENV: "test"
+        DOMAIN_NAME: $DOMAIN_NAME_TEST
+      when: always
+    - when: never
+
+  variables:
+    CONFIG_FOLDER: docker-compose/$CONTAINER_NAME
+  
+  before_script:
+    - apt-get update && apt-get install -y openssh-client
+    - mkdir -p ~/.ssh
+    - echo "$SSH_PRIVATE_KEY" > ~/.ssh/id_rsa
+    - chmod 600 ~/.ssh/id_rsa
+    - ssh-keyscan -p 2200 $SERVER_IP >> ~/.ssh/known_hosts
+  script:
+    # - ssh -o StrictHostKeyChecking=no -p 2200 $SERVER_USER@$ERVER_IP "echo '$CI_DEPLOY_PASSWORD' | docker login $CI_REGISTRY -u $CI_DEPLOY_USER  --password-stdin"
+    - > 
+      ssh -i ~/.ssh/id_rsa -o StrictHostKeyChecking=no -p 2200 $SERVER_USER@$SERVER_IP "
+      mkdir -p $CONFIG_FOLDER && 
+      echo 'NODE_ENV=$MY_ENV' > $CONFIG_FOLDER/.env && 
+      echo 'IMAGE_CONTAINER_NAME=$CONTAINER_NAME' > $CONFIG_FOLDER/.env && 
+      echo 'IMAGE_NAME=$TAG_LATEST' >> $CONFIG_FOLDER/.env && 
+      echo 'CERT_NAME=$CERT_NAME' >> $CONFIG_FOLDER/.env && 
+      echo 'DOMAIN_NAME=$DOMAIN_NAME' >> $CONFIG_FOLDER/.env"
+
+    - scp -i ~/.ssh/id_rsa -o StrictHostKeyChecking=no -P 2200 server/deploy/docker-compose.yml $SERVER_USER@$SERVER_IP:$CONFIG_FOLDER
+    - ssh -i ~/.ssh/id_rsa -o StrictHostKeyChecking=no -p 2200 $SERVER_USER@$SERVER_IP "cd $CONFIG_FOLDER && docker compose pull && docker compose up -d"
+    - ssh -i ~/.ssh/id_rsa -o StrictHostKeyChecking=no -p 2200 $SERVER_USER@$SERVER_IP "docker image prune -f"
+    # - ssh -o StrictHostKeyChecking=no -p 2200 $SERVER_USER@$SERVER_IP "docker logout $CI_REGISTRY"
+
+  needs: ["docker"]

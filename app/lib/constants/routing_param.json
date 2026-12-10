@@ -1,0 +1,87 @@
+[
+    {
+        "routing_externalid": "9999",
+        "applicablefor": [],
+        "title": "BOM Routing",
+        "processes": [
+            {
+                "process_id": "77500927",
+                "sequence": 1,
+                "after": [],
+                "ouputitem": "CUTPCS"
+            },
+            {
+                "process_id": "77500917",
+                "sequence": 2,
+                "after": [
+                    "77500927"
+                ],
+                "ouputitem": "SEWPCS"
+            },
+            {
+                "process_id": "775001527",
+                "sequence": 3,
+                "after": [
+                    "77500917"
+                ],
+                "ouputitem": null
+            }
+        ],
+        "operations": [
+            {
+                "process_id": "77500927",
+                "operation_id": "34",
+                "suboperation_id": "34",
+                "machinesubcategory_id": 0,
+                "factory_id": "",
+                "remarks": "",
+                "jobordermandatory": "false",
+                "costs": [
+                    {
+                        "component_id": "7750018",
+                        "value": 1,
+                        "uom_type": "unit",
+                        "uom": "PCS"
+                    }
+                ],
+                "productiontime": 1.87
+            },
+            {
+                "process_id": "77500917",
+                "operation_id": "35",
+                "suboperation_id": "35",
+                "machinesubcategory_id": 0,
+                "factory_id": "",
+                "remarks": "",
+                "jobordermandatory": "false",
+                "costs": [
+                    {
+                        "component_id": "7750018",
+                        "value": 1,
+                        "uom_type": "unit",
+                        "uom": "PCS"
+                    }
+                ],
+                "productiontime": 38.22
+            },
+            {
+                "process_id": "775001527",
+                "operation_id": "37",
+                "suboperation_id": "37",
+                "machinesubcategory_id": 0,
+                "factory_id": "",
+                "remarks": "",
+                "jobordermandatory": "false",
+                "costs": [
+                    {
+                        "component_id": "7750018",
+                        "value": 1,
+                        "uom_type": "unit",
+                        "uom": "PCS"
+                    }
+                ],
+                "productiontime": 0.89
+            }
+        ]
+    }
+]

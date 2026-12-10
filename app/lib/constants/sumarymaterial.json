@@ -1,0 +1,36 @@
+[
+    {
+      "ArticleCode": "CHEMICAL100102",
+      "ArticleName": "ACID PHOSPHORIC H3PO4",
+      "UOM": "KG",
+      "BuyingPrice": "55000.000",
+      "BuyingCurrencyCode": "VND",
+      "ProductSubCatCode": "CHEMICAL",
+      "CompanyCode": "77500",
+      "CompanyShortName": "PPJ",
+      "CompanyName": "PHONG PHU INTERNATIONAL JSC",
+      "Exrate": "1.000",
+      "UsedPercent": "0.000",
+      "UsedGamLit": "8.000",
+      "Cost": "13.200",
+      "ColorCode": "",
+      "ColorName": ""
+    },
+    {
+      "ArticleCode": "CHEMICAL100097",
+      "ArticleName": "THUOC TIM (KMNO4) - POTASSIUM",
+      "UOM": "KG",
+      "BuyingPrice": "75000.000",
+      "BuyingCurrencyCode": "VND",
+      "ProductSubCatCode": "CHEMICAL",
+      "CompanyCode": "77500",
+      "CompanyShortName": "PPJ",
+      "CompanyName": "PHONG PHU INTERNATIONAL JSC",
+      "Exrate": "1.000",
+      "UsedPercent": "0.000",
+      "UsedGamLit": "8.000",
+      "Cost": "18.000",
+      "ColorCode": "",
+      "ColorName": ""
+    }
+  ]

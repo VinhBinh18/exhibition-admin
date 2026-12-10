@@ -1,0 +1,111 @@
+[
+    {
+      "style_id": 77500404224,
+      "wfxbom_id": 7750146218,
+      "title": "59209033684-test basic bom — All Other Destination",
+      "routing_externalid": 222,
+      "applicablefor": [
+        {
+          "productcolor_id": 775001174,
+          "productsize_id": 775001544
+        }
+      ],
+      "processes": [
+        {
+          "process_id": 77500927,
+          "sequence": 1,
+          "after": [],
+          "ouputitem": "CUTPCS"
+        },
+        {
+          "process_id": 77500917,
+          "sequence": 2,
+          "after": [
+            {
+              "process_id": "77500927"
+            }
+          ],
+          "ouputitem": "SEWPCS"
+        },
+        {
+          "process_id": 775001527,
+          "sequence": 3,
+          "after": [
+            {
+              "process_id": "77500917"
+            }
+          ],
+          "ouputitem": "PACKINGPCS"
+        }
+      ],
+      "operations": [
+        {
+          "process_id": 77500927,
+          "operation_id": 34,
+          "suboperation_id": 34,
+          "machinesubcategory_id": 0,
+          "factory_id": null,
+          "remarks": "",
+          "jobordermandatory": false,
+          "efficiencypercentage": null,
+          "losspercentage": null,
+          "unit": null,
+          "costs": [
+            {
+              "component_id": 7750018,
+              "value": 0.0702,
+              "uom_type": "unit",
+              "uom": "PCS"
+            }
+          ],
+          "productiontime": 1,
+          "additionaltimecomponents": null
+        },
+        {
+          "process_id": 77500917,
+          "operation_id": 35,
+          "suboperation_id": 35,
+          "machinesubcategory_id": 0,
+          "factory_id": null,
+          "remarks": "",
+          "jobordermandatory": false,
+          "efficiencypercentage": null,
+          "losspercentage": null,
+          "unit": null,
+          "costs": [
+            {
+              "component_id": 7750018,
+              "value": 0.0702,
+              "uom_type": "unit",
+              "uom": "PCS"
+            }
+          ],
+          "productiontime": 1,
+          "additionaltimecomponents": null
+        },
+        {
+          "process_id": 775001527,
+          "operation_id": 37,
+          "suboperation_id": 37,
+          "machinesubcategory_id": 0,
+          "factory_id": null,
+          "remarks": "",
+          "jobordermandatory": false,
+          "efficiencypercentage": null,
+          "losspercentage": null,
+          "unit": null,
+          "costs": [
+            {
+              "component_id": 7750018,
+              "value": 0.0702,
+              "uom_type": "unit",
+              "uom": "PCS"
+            }
+          ],
+          "productiontime": 1,
+          "additionaltimecomponents": null
+        }
+      ]
+    }
+  ]
+  

@@ -1,0 +1,326 @@
+[
+  {
+    "WFXDestinationId": "6B056896-B821-F111-B83C-89AA4A03E4B4",
+    "destinationId": "CDB4F807-FC53-F111-B845-A4CDD16FC9D6",
+    "destinationName": "Albania",
+    "projectionQty": 1000,
+    "monthYear": "2026-05-01T00:00:00",
+    "quotationNo": "Hiển thị khi có thông tin tại Booking Combine",
+    "costDetails": [
+      {
+        "rowNo": 1,
+        "additionalChargeName": "Freight",
+        "type": "Amt",
+        "value": 1,
+        "amount": 1
+      },
+      {
+        "rowNo": 2,
+        "additionalChargeName": "Bill + AMS + ISF",
+        "type": "Amt",
+        "value": 1,
+        "amount": 1
+      },
+      {
+        "rowNo": 3,
+        "additionalChargeName": "Trucking",
+        "type": "Amt",
+        "value": 1,
+        "amount": 1
+      },
+      {
+        "rowNo": 4,
+        "additionalChargeName": "Transload",
+        "type": "Amt",
+        "value": 1,
+        "amount": 1
+      },
+      {
+        "rowNo": 5,
+        "additionalChargeName": "Custom/ISF/Handling",
+        "type": "Amt",
+        "value": 1,
+        "amount": 1
+      },
+      {
+        "rowNo": 6,
+        "additionalChargeName": "Insurance",
+        "type": "% of Value",
+        "value": 1,
+        "amount": 0.2752
+      },
+      {
+        "rowNo": 7,
+        "additionalChargeName": "Duty",
+        "type": "% of Value",
+        "value": 1,
+        "amount": 0.2752
+      },
+      {
+        "rowNo": 8,
+        "additionalChargeName": "Total Transportation Cost From Forwarder",
+        "type": "Amt",
+        "value": 5.5504,
+        "amount": 5.5504
+      },
+      {
+        "rowNo": 9,
+        "additionalChargeName": "Interesting Fee",
+        "type": "% of Value",
+        "value": 1,
+        "amount": 0.0555
+      },
+      {
+        "rowNo": 10,
+        "additionalChargeName": "Internal LDP Cost",
+        "type": "Amt",
+        "value": 33.125,
+        "amount": 33.125
+      },
+      {
+        "rowNo": 11,
+        "additionalChargeName": "Margin (X% On LDP Cost)",
+        "type": "% of Value",
+        "value": 1,
+        "amount": 0.3313
+      },
+      {
+        "rowNo": 12,
+        "additionalChargeName": "LDP Cost Offer To Buyer",
+        "type": "Amt",
+        "value": 33.4563,
+        "amount": 33.4563
+      },
+      {
+        "rowNo": 13,
+        "additionalChargeName": "Discount From Forwarder",
+        "type": "Amt",
+        "value": 0.055,
+        "amount": 0.055
+      },
+      {
+        "rowNo": 14,
+        "additionalChargeName": "Total Profit For LDP Cost",
+        "type": "Amt",
+        "value": 0.3863,
+        "amount": 0.3863
+      }
+    ]
+  },
+  {
+    "WFXDestinationId": "6F056896-B821-F111-B83C-89AA4A03E4B4",
+    "destinationId": "8C731C11-FD53-F111-B845-A4CDD16FC9D6",
+    "destinationName": "Angola",
+    "projectionQty": 12345,
+    "monthYear": "2026-05-11T00:00:00",
+    "quotationNo": "Hiển thị khi có thông tin tại Booking Combine",
+    "costDetails": [
+      {
+        "rowNo": 1,
+        "additionalChargeName": "Freight",
+        "type": "Amt",
+        "value": 2,
+        "amount": 2
+      },
+      {
+        "rowNo": 2,
+        "additionalChargeName": "Bill + AMS + ISF",
+        "type": "Amt",
+        "value": 2,
+        "amount": 2
+      },
+      {
+        "rowNo": 3,
+        "additionalChargeName": "Trucking",
+        "type": "Amt",
+        "value": 2,
+        "amount": 2
+      },
+      {
+        "rowNo": 4,
+        "additionalChargeName": "Transload",
+        "type": "Amt",
+        "value": 2,
+        "amount": 2
+      },
+      {
+        "rowNo": 5,
+        "additionalChargeName": "Custom/ISF/Handling",
+        "type": "Amt",
+        "value": 2,
+        "amount": 2
+      },
+      {
+        "rowNo": 6,
+        "additionalChargeName": "Insurance",
+        "type": "% of Value",
+        "value": 2,
+        "amount": 0.5504
+      },
+      {
+        "rowNo": 7,
+        "additionalChargeName": "Duty",
+        "type": "% of Value",
+        "value": 2,
+        "amount": 0.5504
+      },
+      {
+        "rowNo": 8,
+        "additionalChargeName": "Total Transportation Cost From Forwarder",
+        "type": "Amt",
+        "value": 11.1008,
+        "amount": 11.1008
+      },
+      {
+        "rowNo": 9,
+        "additionalChargeName": "Interesting Fee",
+        "type": "% of Value",
+        "value": 2,
+        "amount": 0.222
+      },
+      {
+        "rowNo": 10,
+        "additionalChargeName": "Internal LDP Cost",
+        "type": "Amt",
+        "value": 38.8419,
+        "amount": 38.8419
+      },
+      {
+        "rowNo": 11,
+        "additionalChargeName": "Margin (X% On LDP Cost)",
+        "type": "% of Value",
+        "value": 2,
+        "amount": 0.7768
+      },
+      {
+        "rowNo": 12,
+        "additionalChargeName": "LDP Cost Offer To Buyer",
+        "type": "Amt",
+        "value": 39.6188,
+        "amount": 39.6188
+      },
+      {
+        "rowNo": 13,
+        "additionalChargeName": "Discount From Forwarder",
+        "type": "Amt",
+        "value": 0.1101,
+        "amount": 0.1101
+      },
+      {
+        "rowNo": 14,
+        "additionalChargeName": "Total Profit For LDP Cost",
+        "type": "Amt",
+        "value": 0.8869,
+        "amount": 0.8869
+      }
+    ]
+  },
+  {
+    "WFXDestinationId": "71056896-B821-F111-B83C-89AA4A03E4B4",
+    "destinationId": "A0FE771D-2954-F111-B845-A4CDD16FC9D6",
+    "destinationName": "Antartica",
+    "projectionQty": 2345,
+    "monthYear": "2026-05-15T00:00:00",
+    "quotationNo": "Hiển thị khi có thông tin tại Booking Combine",
+    "costDetails": [
+      {
+        "rowNo": 1,
+        "additionalChargeName": "Freight",
+        "type": "Amt",
+        "value": null,
+        "amount": null
+      },
+      {
+        "rowNo": 2,
+        "additionalChargeName": "Bill + AMS + ISF",
+        "type": "Amt",
+        "value": null,
+        "amount": null
+      },
+      {
+        "rowNo": 3,
+        "additionalChargeName": "Trucking",
+        "type": "Amt",
+        "value": null,
+        "amount": null
+      },
+      {
+        "rowNo": 4,
+        "additionalChargeName": "Transload",
+        "type": "Amt",
+        "value": null,
+        "amount": null
+      },
+      {
+        "rowNo": 5,
+        "additionalChargeName": "Custom/ISF/Handling",
+        "type": "Amt",
+        "value": null,
+        "amount": null
+      },
+      {
+        "rowNo": 6,
+        "additionalChargeName": "Insurance",
+        "type": "% of Value",
+        "value": null,
+        "amount": null
+      },
+      {
+        "rowNo": 7,
+        "additionalChargeName": "Duty",
+        "type": "% of Value",
+        "value": null,
+        "amount": null
+      },
+      {
+        "rowNo": 8,
+        "additionalChargeName": "Total Transportation Cost From Forwarder",
+        "type": "Amt",
+        "value": 0,
+        "amount": 0
+      },
+      {
+        "rowNo": 9,
+        "additionalChargeName": "Interesting Fee",
+        "type": "% of Value",
+        "value": null,
+        "amount": null
+      },
+      {
+        "rowNo": 10,
+        "additionalChargeName": "Internal LDP Cost",
+        "type": "Amt",
+        "value": 27.5191,
+        "amount": 27.5191
+      },
+      {
+        "rowNo": 11,
+        "additionalChargeName": "Margin (X% On LDP Cost)",
+        "type": "% of Value",
+        "value": null,
+        "amount": null
+      },
+      {
+        "rowNo": 12,
+        "additionalChargeName": "LDP Cost Offer To Buyer",
+        "type": "Amt",
+        "value": 27.5191,
+        "amount": 27.5191
+      },
+      {
+        "rowNo": 13,
+        "additionalChargeName": "Discount From Forwarder",
+        "type": "Amt",
+        "value": 0,
+        "amount": 0
+      },
+      {
+        "rowNo": 14,
+        "additionalChargeName": "Total Profit For LDP Cost",
+        "type": "Amt",
+        "value": 0,
+        "amount": 0
+      }
+    ]
+  }
+]

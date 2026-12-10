@@ -1,0 +1,647 @@
+[
+  {
+    "SizeID": 775002169,
+    "SizeCode": "30D/30",
+    "SizeName": "W30L30"
+  },
+  {
+    "SizeID": 775002175,
+    "SizeCode": "31D/30",
+    "SizeName": "W31L30"
+  },
+  {
+    "SizeID": 775002176,
+    "SizeCode": "32D/30",
+    "SizeName": "W32L30"
+  },
+  {
+    "SizeID": 775002177,
+    "SizeCode": "33D/30",
+    "SizeName": "W33L30"
+  },
+  {
+    "SizeID": 775002178,
+    "SizeCode": "34D/30",
+    "SizeName": "W34L30"
+  },
+  {
+    "SizeID": 775002219,
+    "SizeCode": "35D/30",
+    "SizeName": "W35L30"
+  },
+  {
+    "SizeID": 775002179,
+    "SizeCode": "36D/30",
+    "SizeName": "W36L30"
+  },
+  {
+    "SizeID": 775002180,
+    "SizeCode": "38D/30",
+    "SizeName": "W38L30"
+  },
+  {
+    "SizeID": 775002181,
+    "SizeCode": "40D/30",
+    "SizeName": "W40L30"
+  },
+  {
+    "SizeID": 775002182,
+    "SizeCode": "42D/30",
+    "SizeName": "W42L30"
+  },
+  {
+    "SizeID": 775002220,
+    "SizeCode": "44D/30",
+    "SizeName": "W44L30"
+  },
+  {
+    "SizeID": 77500695,
+    "SizeCode": "S",
+    "SizeName": "S"
+  },
+  {
+    "SizeID": 77500696,
+    "SizeCode": "M",
+    "SizeName": "M"
+  },
+  {
+    "SizeID": 77500697,
+    "SizeCode": "L",
+    "SizeName": "L"
+  },
+  {
+    "SizeID": 775001340,
+    "SizeCode": "XL",
+    "SizeName": "XL"
+  },
+  {
+    "SizeID": 775001341,
+    "SizeCode": "XXL",
+    "SizeName": "XXL"
+  },
+  {
+    "SizeID": 775002200,
+    "SizeCode": "34F/34",
+    "SizeName": "W34L34"
+  },
+  {
+    "SizeID": 775002201,
+    "SizeCode": "36F/34",
+    "SizeName": "W36L34"
+  },
+  {
+    "SizeID": 775002202,
+    "SizeCode": "38F/34",
+    "SizeName": "W38L34"
+  },
+  {
+    "SizeID": 775002185,
+    "SizeCode": "30E/32",
+    "SizeName": "W30L32"
+  },
+  {
+    "SizeID": 775002186,
+    "SizeCode": "31E/32",
+    "SizeName": "W31L32"
+  },
+  {
+    "SizeID": 775002187,
+    "SizeCode": "32E/32",
+    "SizeName": "W32L32"
+  },
+  {
+    "SizeID": 775002223,
+    "SizeCode": "33E/32",
+    "SizeName": "W33L32"
+  },
+  {
+    "SizeID": 775002189,
+    "SizeCode": "34E/32",
+    "SizeName": "W34L32"
+  },
+  {
+    "SizeID": 775002221,
+    "SizeCode": "35E/32",
+    "SizeName": "W35L32"
+  },
+  {
+    "SizeID": 775002190,
+    "SizeCode": "36E/32",
+    "SizeName": "W36L32"
+  },
+  {
+    "SizeID": 775002191,
+    "SizeCode": "38E/32",
+    "SizeName": "W38L32"
+  },
+  {
+    "SizeID": 775002192,
+    "SizeCode": "40E/32",
+    "SizeName": "W40L32"
+  },
+  {
+    "SizeID": 775002193,
+    "SizeCode": "42E/32",
+    "SizeName": "W42L32"
+  },
+  {
+    "SizeID": 775002222,
+    "SizeCode": "44E/32",
+    "SizeName": "W44L32"
+  },
+  {
+    "SizeID": 77500680,
+    "SizeCode": "2",
+    "SizeName": "2"
+  },
+  {
+    "SizeID": 77500681,
+    "SizeCode": "4",
+    "SizeName": "4"
+  },
+  {
+    "SizeID": 77500682,
+    "SizeCode": "6",
+    "SizeName": "6"
+  },
+  {
+    "SizeID": 77500683,
+    "SizeCode": "8",
+    "SizeName": "8"
+  },
+  {
+    "SizeID": 77500684,
+    "SizeCode": "10",
+    "SizeName": "10"
+  },
+  {
+    "SizeID": 77500685,
+    "SizeCode": "12",
+    "SizeName": "12"
+  },
+  {
+    "SizeID": 77500686,
+    "SizeCode": "14",
+    "SizeName": "14"
+  },
+  {
+    "SizeID": 77500687,
+    "SizeCode": "16",
+    "SizeName": "16"
+  },
+  {
+    "SizeID": 77500688,
+    "SizeCode": "18",
+    "SizeName": "18"
+  },
+  {
+    "SizeID": 775002734,
+    "SizeCode": "2/28",
+    "SizeName": "W2L28"
+  },
+  {
+    "SizeID": 775002735,
+    "SizeCode": "4/28",
+    "SizeName": "W4L28"
+  },
+  {
+    "SizeID": 775002736,
+    "SizeCode": "6/28",
+    "SizeName": "W6L28"
+  },
+  {
+    "SizeID": 775002737,
+    "SizeCode": "8/28",
+    "SizeName": "W8L28"
+  },
+  {
+    "SizeID": 775002738,
+    "SizeCode": "10/28",
+    "SizeName": "W10L28"
+  },
+  {
+    "SizeID": 775002739,
+    "SizeCode": "12/28",
+    "SizeName": "W12L28"
+  },
+  {
+    "SizeID": 775002740,
+    "SizeCode": "14/28",
+    "SizeName": "W14L28"
+  },
+  {
+    "SizeID": 775002741,
+    "SizeCode": "16/28",
+    "SizeName": "W16L28"
+  },
+  {
+    "SizeID": 775002742,
+    "SizeCode": "18/28",
+    "SizeName": "W18L28"
+  },
+  {
+    "SizeID": 775002743,
+    "SizeCode": "2/29",
+    "SizeName": "W2L29"
+  },
+  {
+    "SizeID": 775002744,
+    "SizeCode": "4/29",
+    "SizeName": "W4L29"
+  },
+  {
+    "SizeID": 775002745,
+    "SizeCode": "6/29",
+    "SizeName": "W6L29"
+  },
+  {
+    "SizeID": 775002746,
+    "SizeCode": "8/29",
+    "SizeName": "W8L29"
+  },
+  {
+    "SizeID": 775002747,
+    "SizeCode": "10/29",
+    "SizeName": "W10L29"
+  },
+  {
+    "SizeID": 775002748,
+    "SizeCode": "12/29",
+    "SizeName": "W12L29"
+  },
+  {
+    "SizeID": 775002749,
+    "SizeCode": "14/29",
+    "SizeName": "W14L29"
+  },
+  {
+    "SizeID": 775002750,
+    "SizeCode": "16/29",
+    "SizeName": "W16L29"
+  },
+  {
+    "SizeID": 775002751,
+    "SizeCode": "18/29",
+    "SizeName": "W18L29"
+  },
+  {
+    "SizeID": 775002752,
+    "SizeCode": "2/30",
+    "SizeName": "W2L30"
+  },
+  {
+    "SizeID": 775002753,
+    "SizeCode": "4/30",
+    "SizeName": "W4L30"
+  },
+  {
+    "SizeID": 775002754,
+    "SizeCode": "6/30",
+    "SizeName": "W6L30"
+  },
+  {
+    "SizeID": 775002755,
+    "SizeCode": "8/30",
+    "SizeName": "W8L30"
+  },
+  {
+    "SizeID": 775002756,
+    "SizeCode": "10/30",
+    "SizeName": "W10L30"
+  },
+  {
+    "SizeID": 775002757,
+    "SizeCode": "12/30",
+    "SizeName": "W12L30"
+  },
+  {
+    "SizeID": 775002758,
+    "SizeCode": "14/30",
+    "SizeName": "W14L30"
+  },
+  {
+    "SizeID": 775002759,
+    "SizeCode": "16/30",
+    "SizeName": "W16L30"
+  },
+  {
+    "SizeID": 775002760,
+    "SizeCode": "18/30",
+    "SizeName": "W18L30"
+  },
+  {
+    "SizeID": 775002761,
+    "SizeCode": "2/31",
+    "SizeName": "W2L31"
+  },
+  {
+    "SizeID": 775002762,
+    "SizeCode": "4/31",
+    "SizeName": "W4L31"
+  },
+  {
+    "SizeID": 775002763,
+    "SizeCode": "6/31",
+    "SizeName": "W6L31"
+  },
+  {
+    "SizeID": 775002764,
+    "SizeCode": "8/31",
+    "SizeName": "W8L31"
+  },
+  {
+    "SizeID": 775002765,
+    "SizeCode": "10/31",
+    "SizeName": "W10L31"
+  },
+  {
+    "SizeID": 775002766,
+    "SizeCode": "12/31",
+    "SizeName": "W12L31"
+  },
+  {
+    "SizeID": 775002767,
+    "SizeCode": "14/31",
+    "SizeName": "W14L31"
+  },
+  {
+    "SizeID": 775002768,
+    "SizeCode": "16/31",
+    "SizeName": "W16L31"
+  },
+  {
+    "SizeID": 775002769,
+    "SizeCode": "18/31",
+    "SizeName": "W18L31"
+  },
+  {
+    "SizeID": 775002770,
+    "SizeCode": "2/32",
+    "SizeName": "W2L32"
+  },
+  {
+    "SizeID": 775002771,
+    "SizeCode": "4/32",
+    "SizeName": "W4L32"
+  },
+  {
+    "SizeID": 775002772,
+    "SizeCode": "6/32",
+    "SizeName": "W6L32"
+  },
+  {
+    "SizeID": 775002773,
+    "SizeCode": "8/32",
+    "SizeName": "W8L32"
+  },
+  {
+    "SizeID": 775002774,
+    "SizeCode": "10/32",
+    "SizeName": "W10L32"
+  },
+  {
+    "SizeID": 775002775,
+    "SizeCode": "12/32",
+    "SizeName": "W12L32"
+  },
+  {
+    "SizeID": 775002776,
+    "SizeCode": "14/32",
+    "SizeName": "W14L32"
+  },
+  {
+    "SizeID": 775002777,
+    "SizeCode": "16/32",
+    "SizeName": "W16L32"
+  },
+  {
+    "SizeID": 775002778,
+    "SizeCode": "18/32",
+    "SizeName": "W18L32"
+  },
+  {
+    "SizeID": 775002779,
+    "SizeCode": "2/34",
+    "SizeName": "W2L34"
+  },
+  {
+    "SizeID": 775002780,
+    "SizeCode": "4/34",
+    "SizeName": "W4L34"
+  },
+  {
+    "SizeID": 775002781,
+    "SizeCode": "6/34",
+    "SizeName": "W6L34"
+  },
+  {
+    "SizeID": 775002782,
+    "SizeCode": "8/34",
+    "SizeName": "W8L34"
+  },
+  {
+    "SizeID": 775009642,
+    "SizeCode": "10A/34",
+    "SizeName": "W10L34"
+  },
+  {
+    "SizeID": 775002784,
+    "SizeCode": "12/34",
+    "SizeName": "W12L34"
+  },
+  {
+    "SizeID": 775002785,
+    "SizeCode": "14/34",
+    "SizeName": "W14L34"
+  },
+  {
+    "SizeID": 775002786,
+    "SizeCode": "16/34",
+    "SizeName": "W16L34"
+  },
+  {
+    "SizeID": 775002787,
+    "SizeCode": "18/34",
+    "SizeName": "W18L34"
+  },
+  {
+    "SizeID": 775008429,
+    "SizeCode": "S/M",
+    "SizeName": "S/M"
+  },
+  {
+    "SizeID": 775008431,
+    "SizeCode": "L/XL",
+    "SizeName": "L/XL"
+  },
+  {
+    "SizeID": 7750013664,
+    "SizeCode": "2/27",
+    "SizeName": "W2L27"
+  },
+  {
+    "SizeID": 7750013665,
+    "SizeCode": "4/27",
+    "SizeName": "W4L27"
+  },
+  {
+    "SizeID": 7750013666,
+    "SizeCode": "6/27",
+    "SizeName": "W6L27"
+  },
+  {
+    "SizeID": 7750013667,
+    "SizeCode": "8/27",
+    "SizeName": "W8L27"
+  },
+  {
+    "SizeID": 7750013668,
+    "SizeCode": "10/27",
+    "SizeName": "W10L27"
+  },
+  {
+    "SizeID": 7750013669,
+    "SizeCode": "12/27",
+    "SizeName": "W12L27"
+  },
+  {
+    "SizeID": 7750013670,
+    "SizeCode": "14/27",
+    "SizeName": "W14L27"
+  },
+  {
+    "SizeID": 7750013671,
+    "SizeCode": "16/27",
+    "SizeName": "W16L27"
+  },
+  {
+    "SizeID": 7750013672,
+    "SizeCode": "18/27",
+    "SizeName": "W18L27"
+  },
+  {
+    "SizeID": 775002197,
+    "SizeCode": "32E/34",
+    "SizeName": "W32L34"
+  },
+  {
+    "SizeID": 775002482,
+    "SizeCode": "3XL",
+    "SizeName": "3XL"
+  },
+  {
+    "SizeID": 775008351,
+    "SizeCode": "4XL",
+    "SizeName": "4XL"
+  },
+  {
+    "SizeID": 7750014091,
+    "SizeCode": "5XLA",
+    "SizeName": "5XL"
+  },
+  {
+    "SizeID": 7750013128,
+    "SizeCode": "2XLC",
+    "SizeName": "2XL"
+  },
+  {
+    "SizeID": 775004980,
+    "SizeCode": "1X",
+    "SizeName": "1X"
+  },
+  {
+    "SizeID": 775004981,
+    "SizeCode": "2X",
+    "SizeName": "2X"
+  },
+  {
+    "SizeID": 775004982,
+    "SizeCode": "3X",
+    "SizeName": "3X"
+  },
+  {
+    "SizeID": 775002173,
+    "SizeCode": "28D/30",
+    "SizeName": "W28L30"
+  },
+  {
+    "SizeID": 775002174,
+    "SizeCode": "29D/30",
+    "SizeName": "W29L30"
+  },
+  {
+    "SizeID": 775002183,
+    "SizeCode": "28D/32",
+    "SizeName": "W28L32"
+  },
+  {
+    "SizeID": 775002184,
+    "SizeCode": "29E/32",
+    "SizeName": "W29L32"
+  },
+  {
+    "SizeID": 7750017752,
+    "SizeCode": "2/26.5",
+    "SizeName": "W2L26.5"
+  },
+  {
+    "SizeID": 7750017753,
+    "SizeCode": "4/26.5",
+    "SizeName": "W4L26.5"
+  },
+  {
+    "SizeID": 7750017754,
+    "SizeCode": "6/26.5",
+    "SizeName": "W6L26.5"
+  },
+  {
+    "SizeID": 7750017755,
+    "SizeCode": "10/26.5",
+    "SizeName": "W10L26.5"
+  },
+  {
+    "SizeID": 7750017756,
+    "SizeCode": "8/26.5",
+    "SizeName": "W8L26.5"
+  },
+  {
+    "SizeID": 7750017757,
+    "SizeCode": "12/26.5",
+    "SizeName": "W12L26.5"
+  },
+  {
+    "SizeID": 7750017758,
+    "SizeCode": "14/26.5",
+    "SizeName": "W14L26.5"
+  },
+  {
+    "SizeID": 7750017759,
+    "SizeCode": "16/26.5",
+    "SizeName": "W16L26.5"
+  },
+  {
+    "SizeID": 7750017760,
+    "SizeCode": "18/26.5",
+    "SizeName": "W18L26.5"
+  },
+  {
+    "SizeID": 7750017761,
+    "SizeCode": "20/26.5",
+    "SizeName": "W20L26.5"
+  },
+  {
+    "SizeID": 7750021475,
+    "SizeCode": "MCK+STANDARD",
+    "SizeName": "MCK STANDARD"
+  },
+  {
+    "SizeID": 7750021476,
+    "SizeCode": "LP+STANDARD",
+    "SizeName": "LP STANDARD"
+  },
+  {
+    "SizeID": 7750021477,
+    "SizeCode": "HG+STANDARD",
+    "SizeName": "HG STANDARD"
+  }
+]

@@ -1,0 +1,442 @@
+[
+	{
+		"product_id": "77500403202",
+		"company_code": "77500",
+		"member_company_code": 77500,
+		"company_division_code": "PPJ HCM-77500COM-ADD",
+		"user_name": 1,
+		"bom_externalid": 13041579034, 
+		"wfxbom_id": 7750146012,
+		"description": "test API BOM full",
+		"currency_code": "VND",
+		"Is_sampling_BOM": 1,
+		"asondate": "2025-11-04T10:08:49.640",
+		"expectedorderqty": [
+			{
+				"productcolor_id": 0,
+				"qty": 1
+			}
+		],
+		"materialstatus": 0,
+		"routingstatus": 0,
+		"coststatus": 0,
+		"sections": [
+			{
+				"title": "FABRIC",
+				"category": "03",
+				"subcategories": [
+					{
+						"subcategory_id": -1
+					}
+				],
+				"materiallines": [
+					{
+						"line_externalid": 1,
+						"article_id": "775001003",
+						"wfxbomline_id": 1,
+						"bodytype": null,
+						"placement": null,
+                        "materialsizes": [],
+                        "colordep": "base",
+                        "sizedep": "base",
+						"materialcolors": [],
+						"consumption": {
+							"qty": 1.2,
+							"foritems": 1,
+							"uom": "YRD"
+						},
+						"wastagepercentage": 1.4,
+						"manfacturingbom_externalid": null,
+						"supplier_companycode": 77536,
+						"rate": {
+							"value": 3,
+							"uom": "YRD"
+						},
+						"priceinpurchaseuom": {
+							"value": 3,
+							"uom": "YRD"
+						},
+						"othercost": null,
+						"purchaseofficer_userid": 11576,
+						"deliveryterm_code": null,
+						"destinations": null,
+						"shipmenttype": "Local",
+						"shipmentmode_code": null,
+						"supplier_ref": null,
+						"production_remarks": "",
+						"readyforprocessing": "true",
+						"usedinprocess": [
+							{
+								"process_id": 77500927,
+								"consumption": 1.2
+							}
+						]
+					},
+					{
+						"line_externalid": 2,
+						"article_id": "775001007",
+						"wfxbomline_id": 2,
+						"bodytype": null,
+						"placement": null,
+						"materialsizes": [],
+                        "colordep": "base",
+                        "sizedep": "base",
+						"materialcolors": [],
+						"consumption": {
+							"qty": 0.3,
+							"foritems": 1,
+							"uom": "YRD"
+						},
+						"wastagepercentage": 0.7,
+						"manfacturingbom_externalid": null,
+						"supplier_companycode": 77608,
+						"rate": {
+							"value": 4600,
+							"uom": "YRD"
+						},
+						"priceinpurchaseuom": {
+							"value": 4600,
+							"uom": "YRD"
+						},
+						"othercost": null,
+						"purchaseofficer_userid": 11576,
+						"deliveryterm_code": null,
+						"destinations": null,
+						"shipmenttype": "Local",
+						"shipmentmode_code": null,
+						"supplier_ref": null,
+						"production_remarks": "",
+						"readyforprocessing": "true",
+						"usedinprocess": [
+							{
+								"process_id": 77500927,
+								"consumption": 0.3
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "SEWING TRIMS",
+				"category": "05",
+				"subcategories": [
+					{
+						"subcategory_id": -1
+					}
+				],
+				"materiallines": [
+					{
+						"line_externalid": 3,
+						"article_id": "77500310497",
+						"wfxbomline_id": 3,
+						"bodytype": null,
+						"placement": null,
+						"materialsizes": [],
+                        "colordep": "base",
+                        "sizedep": "base",
+						"materialcolors": [],
+						"consumption": {
+							"qty": 1,
+							"foritems": 1,
+							"uom": "PCS"
+						},
+						"wastagepercentage": 0.7,
+						"manfacturingbom_externalid": null,
+						"supplier_companycode": 77765,
+						"rate": {
+							"value": 13000,
+							"uom": "PCS"
+						},
+						"priceinpurchaseuom": {
+							"value": 13000,
+							"uom": "PCS"
+						},
+						"othercost": null,
+						"purchaseofficer_userid": 11576,
+						"deliveryterm_code": null,
+						"destinations": null,
+						"shipmenttype": "Local",
+						"shipmentmode_code": null,
+						"supplier_ref": null,
+						"production_remarks": "",
+						"readyforprocessing": "true",
+						"usedinprocess": [
+							{
+								"process_id": 77500917,
+								"consumption": 1
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "PACKING TRIMS",
+				"category": "05",
+				"subcategories": [
+					{
+						"subcategory_id": -1
+					}
+				],
+				"materiallines": [
+					{
+						"line_externalid": 4,
+						"article_id": "77500396169",
+						"wfxbomline_id": 4,
+						"bodytype": null,
+						"placement": null,
+						"materialsizes": [],
+                        "colordep": "base",
+                        "sizedep": "base",
+						"materialcolors": [],
+						"consumption": {
+							"qty": 1,
+							"foritems": 1,
+							"uom": "PCS"
+						},
+						"wastagepercentage": 0.7,
+						"manfacturingbom_externalid": null,
+						"supplier_companycode": 87686,
+						"rate": {
+							"value": 10000,
+							"uom": "PCS"
+						},
+						"priceinpurchaseuom": {
+							"value": 10000,
+							"uom": "PCS"
+						},
+						"othercost": null,
+						"purchaseofficer_userid": 11576,
+						"deliveryterm_code": null,
+						"destinations": null,
+						"shipmenttype": "Local",
+						"shipmentmode_code": null,
+						"supplier_ref": null,
+						"production_remarks": "",
+						"readyforprocessing": "true",
+						"usedinprocess": [
+							{
+								"process_id": 775001527,
+								"consumption": 1
+							}
+						]
+					}
+				]
+			}
+		],
+		"recipes": [
+			{
+				"wfxrecipe_id": 14033,
+				"productcolors": [
+					{
+						"productcolor_id": "7750020357"
+					}
+				],
+				"usedinprocess_id": 775005624
+			}
+		],
+		"additionalcosts": [
+			{
+				"additionalcharge_id": "7750015",
+				"type": "profitpercentageonrunningtotal",
+				"value": 2,
+				"currency_code": "VND"
+			},
+			{
+				"additionalcharge_id": "7750017",
+				"type": "markuppercentageonrunningtotal",
+				"value": 5,
+				"currency_code": "VND"
+			}
+		],
+		"sellingprice": [],
+		"routings": [
+			{
+				"routing_externalid": 9999,
+				"applicablefor": "[]",
+				"processes": [
+					{
+						"process_id": 77500927,
+						"sequence": 1,
+						"after": [],
+						"ouputitem": "CUTPCS"
+					},
+					{
+						"process_id": 77500917,
+						"sequence": 3,
+						"after": [
+							"77500926"
+						],
+						"ouputitem": "SEWPCS"
+					},
+					{
+						"process_id": 77500926,
+						"sequence": 2,
+						"after": [
+							"77500927"
+						],
+						"ouputitem": "EMBPCS"
+					},
+					{
+						"process_id": 775001527,
+						"sequence": 6,
+						"after": [
+							"77500136182"
+						],
+						"ouputitem": ""
+					},
+					{
+						"process_id": 77500136182,
+						"sequence": 5,
+						"after": [
+							"775005624"
+						],
+						"ouputitem": "PRINT2PCS"
+					},
+					{
+						"process_id": 775005624,
+						"sequence": 4,
+						"after": [
+							"77500917"
+						],
+						"ouputitem": "SENDTOFINISHPCS"
+					}
+				],
+				"operations": [
+					{
+						"process_id": 77500917,
+						"operation_id": "35",
+						"suboperation_id": "35",
+						"machinesubcategory_id": 0,
+						"factory_id": "",
+						"remarks": "",
+						"jobordermandatory": "false",
+						"efficiencypercentage": null,
+						"losspercentage": null,
+						"unit": null,
+						"costs": [
+							{
+								"component_id": 7750018,
+								"uom_type": "unit",
+								"uom": "PCS",
+								"value": 12
+							}
+						],
+						"productiontime": 10.57610034942627,
+						"additionaltimecomponents": null
+					},
+					{
+						"process_id": 77500927,
+						"operation_id": "34",
+						"suboperation_id": "34",
+						"machinesubcategory_id": 0,
+						"factory_id": "",
+						"remarks": "",
+						"jobordermandatory": "false",
+						"efficiencypercentage": null,
+						"losspercentage": null,
+						"unit": null,
+						"costs": [
+							{
+								"component_id": 7750018,
+								"uom_type": "unit",
+								"uom": "PCS",
+								"value": 250
+							}
+						],
+						"productiontime": 4.871500015258789,
+						"additionaltimecomponents": null
+					},
+					{
+						"process_id": 775001527,
+						"operation_id": "37",
+						"suboperation_id": "37",
+						"machinesubcategory_id": 0,
+						"factory_id": "",
+						"remarks": "",
+						"jobordermandatory": "false",
+						"efficiencypercentage": null,
+						"losspercentage": null,
+						"unit": null,
+						"costs": [
+							{
+								"component_id": 7750018,
+								"uom_type": "unit",
+								"uom": "PCS",
+								"value": 32
+							}
+						],
+						"productiontime": 4.1184000968933105,
+						"additionaltimecomponents": null
+					},
+					{
+						"process_id": 775005624,
+						"operation_id": "36",
+						"suboperation_id": "36",
+						"machinesubcategory_id": 0,
+						"factory_id": "",
+						"remarks": "",
+						"jobordermandatory": "false",
+						"efficiencypercentage": null,
+						"losspercentage": null,
+						"unit": null,
+						"costs": [
+							{
+								"component_id": 7750018,
+								"uom_type": "unit",
+								"uom": "PCS",
+								"value": 21
+							}
+						],
+						"productiontime": 3.634,
+						"additionaltimecomponents": null
+					},
+					{
+						"process_id": 77500926,
+						"operation_id": "45",
+						"suboperation_id": "45",
+						"machinesubcategory_id": 0,
+						"factory_id": "",
+						"remarks": "",
+						"jobordermandatory": false,
+						"efficiencypercentage": null,
+						"losspercentage": null,
+						"unit": null,
+						"costs": [
+							{
+								"component_id": 7750018,
+								"uom_type": "unit",
+								"uom": "PCS",
+								"value": 15
+							}
+						],
+						"productiontime": 4.1184000968933105,
+						"additionaltimecomponents": null
+					},
+					{
+						"process_id": 77500136182,
+						"operation_id": "43",
+						"suboperation_id": "43",
+						"machinesubcategory_id": 0,
+						"factory_id": "",
+						"remarks": "",
+						"jobordermandatory": "false",
+						"efficiencypercentage": null,
+						"losspercentage": null,
+						"unit": null,
+						"costs": [
+							{
+								"component_id": 7750018,
+								"uom_type": "unit",
+								"uom": "PCS",
+								"value": 60
+							}
+						],
+						"productiontime": 22.025,
+						"additionaltimecomponents": null
+					}
+				],
+				"title": "BOM Routing"
+			}
+		]
+	}
+]

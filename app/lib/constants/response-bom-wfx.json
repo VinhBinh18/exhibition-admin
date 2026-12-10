@@ -1,0 +1,40 @@
+{
+    "responseID": 0.0,
+    "responseData": [
+        {
+            "product_id": "77500404345",
+            "bom_externalid": "273279724997",
+            "wfxbom_id": "7750146306",
+            "materiallines": [
+                {
+                    "line_externalid": "3",
+                    "article_id": "77500917",
+                    "wfxbomline_id": "3"
+                },
+                {
+                    "line_externalid": "2",
+                    "article_id": "77500927",
+                    "wfxbomline_id": "2"
+                },
+                {
+                    "line_externalid": "4",
+                    "article_id": "775001527",
+                    "wfxbomline_id": "4"
+                },
+                {
+                    "line_externalid": "1",
+                    "article_id": "77500143517",
+                    "wfxbomline_id": "1"
+                },
+                {
+                    "line_externalid": "5",
+                    "article_id": "77500143517",
+                    "wfxbomline_id": "5"
+                }
+            ]
+        }
+    ],
+    "errorMsg": "",
+    "status": "Success",
+    "statusCode": 200
+}

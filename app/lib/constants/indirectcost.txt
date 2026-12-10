@@ -1,0 +1,57 @@
+[
+  {
+    "no": 1,
+    "chargeName": "Bank Fee",
+    "basis": "% on total material cost",
+    "currencyCode": "USD",
+    "budget": 1,
+    "rateEdit": 1,
+    "value": 0,
+    "valueCsCurr": 0,
+    "valueCompCurr": 0
+  },
+  {
+    "no": 2,
+    "chargeName": "Export Import Fee",
+    "basis": "Amt",
+    "currencyCode": "USD",
+    "budget": 0.5,
+    "rateEdit": 0.5,
+    "value": 0.5,
+    "valueCsCurr": 0.5,
+    "valueCompCurr": 13050
+  },
+  {
+    "no": 3,
+    "chargeName": "Management Fee",
+    "basis": "% Markup on running total",
+    "currencyCode": "USD",
+    "budget": 0.2,
+    "rateEdit": 0.2,
+    "value": 0.001,
+    "valueCsCurr": 0.001,
+    "valueCompCurr": 26.1
+  },
+  {
+    "no": 4,
+    "chargeName": "Courier Fee",
+    "basis": "Amt",
+    "currencyCode": "USD",
+    "budget": 0.2,
+    "rateEdit": 0.2,
+    "value": 0.2,
+    "valueCsCurr": 0.2,
+    "valueCompCurr": 5220
+  },
+  {
+    "no": 5,
+    "chargeName": "Garment Test",
+    "basis": "Amt",
+    "currencyCode": "USD",
+    "budget": 0.4,
+    "rateEdit": 0.4,
+    "value": 0.4,
+    "valueCsCurr": 0.4,
+    "valueCompCurr": 10440
+  }
+]

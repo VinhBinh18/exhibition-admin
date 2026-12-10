@@ -1,0 +1,22 @@
+version: '3.4'
+
+services:
+  textile-fe:
+    image: $IMAGE_NAME
+    container_name: $IMAGE_CONTAINER_NAME
+    restart: always
+    environment:
+      - TZ=Asia/Ho_Chi_Minh
+      - VIRTUAL_HOST=$DOMAIN_NAME
+      - CERT_NAME=$CERT_NAME
+      - VIRTUAL_PORT=3000
+    extra_hosts:
+      - "sts.ppj-international.com:172.16.39.132"
+      - "gitlab.ppj-international.com:172.16.39.135"
+    networks:
+      - proxy
+
+networks:
+  proxy:
+    name: nginx-network
+    external: true

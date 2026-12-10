@@ -1,0 +1,741 @@
+[ 
+
+    { 
+
+        "product_id": "77500404554", 
+
+        "company_code": "77500", 
+
+        "member_company_code": 77500, 
+
+        "company_division_code": "7750001", 
+
+        "user_name": 1, 
+
+        "bom_externalid": 373997186700, 
+
+        "wfxbom_id": 7750146455, 
+
+        "description": "Issue427919-TESTWFX", 
+
+        "currency_code": "USD", 
+
+        "Is_sampling_BOM": 0, 
+
+        "asondate": "2026-08-26",  
+
+        "expectedorderqty": [ 
+
+            { 
+
+                "productcolor_id": 775001194, 
+
+                "qty": 1000ư 
+
+            } 
+
+        ], 
+
+        "materialstatus": 0, 
+
+        "routingstatus": 0, 
+
+        "coststatus": 0, 
+
+        "sections": [ 
+
+            { 
+
+                "title": "FABRIC", 
+
+                "category": "03", 
+
+                "subcategories": [ 
+
+                    { 
+
+                        "subcategory_id": -1 
+
+                    } 
+
+                ], 
+
+                "materiallines": [ 
+
+                    { 
+
+                        "line_externalid": 1, 
+
+                        "article_id": "77500404378", 
+
+                        "wfxbomline_id": 1, 
+
+                        "bodytype": "BODY", 
+
+                        "placement": null, 
+
+                        "colordep": "table", 
+
+                        "sizedep": "table", 
+
+                        "materialcolors": [ 
+
+                            { 
+
+                                "materialcolor_id": "7750036778", 
+
+                                "productcolors": [ 
+
+                                    { 
+
+                                        "productcolor_id": "775001194" 
+
+                                    } 
+
+                                ] 
+
+                            } 
+
+                        ], 
+
+                        "materialsizes": [ 
+
+                            { 
+
+                                "materialsize_id": "77500860", 
+
+                                "productsizes": [ 
+
+                                    { 
+
+                                        "productsize_id": "775001532" 
+
+                                    }, 
+
+                                    { 
+
+                                        "productsize_id": "775001533" 
+
+                                    }, 
+
+                                    { 
+
+                                        "productsize_id": "775001534" 
+
+                                    } 
+
+                                ] 
+
+                            } 
+
+                        ], 
+
+                        "consumption": { 
+
+                            "qty": 1.1, 
+
+                            "foritems": 1, 
+
+                            "uom": "YRD" 
+
+                        }, 
+
+                        "wastagepercentage": 1.4, 
+
+                        "manfacturingbom_externalid": 53378869443, 
+
+                        "supplier_companycode": "0", 
+
+                        "rate": { 
+
+                            "value": 170609.7, 
+
+                            "uom": "YRD", 
+
+                            "currency_code": "VND" 
+
+                        }, 
+
+                        "priceinpurchaseuom": { 
+
+                            "value": 170609.7, 
+
+                            "uom": "YRD" 
+
+                        }, 
+
+                        "othercost": null, 
+
+                        "purchaseofficer_userid": 598, 
+
+                        "deliveryterm_code": "DTD", 
+
+                        "destinations": null, 
+
+                        "shipmenttype": "Imported", 
+
+                        "shipmentmode_code": null, 
+
+                        "supplier_ref": null, 
+
+                        "production_remarks": "", 
+
+                        "readyforprocessing": "true", 
+
+                        "AddaVariant": 0, 
+
+                        "parent_line_externalid": 0, 
+
+                        "parent_wfxbomline_id": 0, 
+
+                        "usedinprocess": [] 
+
+                    }, 
+
+                    { 
+
+                        "line_externalid": 2, 
+
+                        "article_id": "77500404378", 
+
+                        "wfxbomline_id": 2, 
+
+                        "bodytype": "BODY", 
+
+                        "placement": "Variant-test", 
+
+                        "colordep": "table", 
+
+                        "sizedep": "table", 
+
+                        "materialcolors": [ 
+
+                            { 
+
+                                "materialcolor_id": "7750036778", 
+
+                                "productcolors": [ 
+
+                                    { 
+
+                                        "productcolor_id": "775001194" 
+
+                                    } 
+
+                                ] 
+
+                            } 
+
+                        ], 
+
+                        "materialsizes": [ 
+
+                            { 
+
+                                "materialsize_id": "77500860", 
+
+                                "productsizes": [ 
+
+                                    { 
+
+                                        "productsize_id": "775001532" 
+
+                                    }, 
+
+                                    { 
+
+                                        "productsize_id": "775001533" 
+
+                                    } 
+
+                                ] 
+
+                            } 
+
+                        ], 
+
+                        "consumption": { 
+
+                            "qty": 2.2, 
+
+                            "foritems": 1, 
+
+                            "uom": "YRD" 
+
+                        }, 
+
+                        "wastagepercentage": 1.4, 
+
+                        "manfacturingbom_externalid": 53378869443, 
+
+                        "supplier_companycode": "0", 
+
+                        "rate": { 
+
+                            "value": 170609.7, 
+
+                            "uom": "YRD", 
+
+                            "currency_code": "VND" 
+
+                        }, 
+
+                        "priceinpurchaseuom": { 
+
+                            "value": 170609.7, 
+
+                            "uom": "YRD" 
+
+                        }, 
+
+                        "othercost": null, 
+
+                        "purchaseofficer_userid": 598, 
+
+                        "deliveryterm_code": "DTD", 
+
+                        "destinations": null, 
+
+                        "shipmenttype": "Imported", 
+
+                        "shipmentmode_code": null, 
+
+                        "supplier_ref": null, 
+
+                        "production_remarks": "", 
+
+                        "readyforprocessing": "true", 
+
+                        "AddaVariant": 1, 
+
+                        "parent_line_externalid": 1, 
+
+                        "parent_wfxbomline_id": 1, 
+
+                        "usedinprocess": [] 
+
+                    } 
+
+                ] 
+
+            }, 
+
+            { 
+
+                "title": "PT", 
+
+                "category": "05", 
+
+                "subcategories": [ 
+
+                    { 
+
+                        "subcategory_id": -1 
+
+                    } 
+
+                ], 
+
+                "materiallines": [ 
+
+                    { 
+
+                        "line_externalid": 3, 
+
+                        "article_id": "775001566", 
+
+                        "wfxbomline_id": 3, 
+
+                        "bodytype": null, 
+
+                        "placement": null, 
+
+                        "colordep": "table", 
+
+                        "sizedep": "none", 
+
+                        "materialcolors": [ 
+
+                            { 
+
+                                "materialcolor_id": "7750029", 
+
+                                "productcolors": [ 
+
+                                    { 
+
+                                        "productcolor_id": "775001194" 
+
+                                    } 
+
+                                ] 
+
+                            } 
+
+                        ], 
+
+                        "materialsizes": [], 
+
+                        "consumption": { 
+
+                            "qty": 10.02, 
+
+                            "foritems": 1, 
+
+                            "uom": "MTR" 
+
+                        }, 
+
+                        "wastagepercentage": 0.7, 
+
+                        "manfacturingbom_externalid": null, 
+
+                        "supplier_companycode": "77742", 
+
+                        "rate": { 
+
+                            "value": 27.0155, 
+
+                            "uom": "MTR", 
+
+                            "currency_code": "VND" 
+
+                        }, 
+
+                        "priceinpurchaseuom": { 
+
+                            "value": 54031, 
+
+                            "uom": "2000MTRCONE" 
+
+                        }, 
+
+                        "othercost": null, 
+
+                        "purchaseofficer_userid": 598, 
+
+                        "deliveryterm_code": "DTD", 
+
+                        "destinations": null, 
+
+                        "shipmenttype": "Local", 
+
+                        "shipmentmode_code": null, 
+
+                        "supplier_ref": null, 
+
+                        "production_remarks": "", 
+
+                        "readyforprocessing": "true", 
+
+                        "AddaVariant": 0, 
+
+                        "parent_line_externalid": 0, 
+
+                        "parent_wfxbomline_id": 0, 
+
+                        "usedinprocess": [] 
+
+                    } 
+
+                ] 
+
+            }, 
+
+            { 
+
+                "title": "EMBROIDERY", 
+
+                "category": "05", 
+
+                "subcategories": [ 
+
+                    { 
+
+                        "subcategory_id": -1 
+
+                    } 
+
+                ], 
+
+                "materiallines": [ 
+
+                    { 
+
+                        "line_externalid": 4, 
+
+                        "article_id": "77500421", 
+
+                        "wfxbomline_id": 4, 
+
+                        "bodytype": null, 
+
+                        "placement": null, 
+
+                        "colordep": "table", 
+
+                        "sizedep": "none", 
+
+                        "materialcolors": [ 
+
+                            { 
+
+                                "materialcolor_id": "77500171", 
+
+                                "productcolors": [ 
+
+                                    { 
+
+                                        "productcolor_id": "775001194" 
+
+                                    } 
+
+                                ] 
+
+                            } 
+
+                        ], 
+
+                        "materialsizes": [], 
+
+                        "consumption": { 
+
+                            "qty": 506, 
+
+                            "foritems": 1, 
+
+                            "uom": "MTR" 
+
+                        }, 
+
+                        "wastagepercentage": 0.7, 
+
+                        "manfacturingbom_externalid": null, 
+
+                        "supplier_companycode": "77742", 
+
+                        "rate": { 
+
+                            "value": 10.5456, 
+
+                            "uom": "MTR", 
+
+                            "currency_code": "VND" 
+
+                        }, 
+
+                        "priceinpurchaseuom": { 
+
+                            "value": 52728, 
+
+                            "uom": "5000MTRCONE" 
+
+                        }, 
+
+                        "othercost": null, 
+
+                        "purchaseofficer_userid": 598, 
+
+                        "deliveryterm_code": "DTD", 
+
+                        "destinations": null, 
+
+                        "shipmenttype": "Local", 
+
+                        "shipmentmode_code": null, 
+
+                        "supplier_ref": null, 
+
+                        "production_remarks": "", 
+
+                        "readyforprocessing": "true", 
+
+                        "AddaVariant": 0, 
+
+                        "parent_line_externalid": 0, 
+
+                        "parent_wfxbomline_id": 0, 
+
+                        "usedinprocess": [] 
+
+                    } 
+
+                ] 
+
+            }, 
+
+            { 
+
+                "title": "WASHING", 
+
+                "category": "12", 
+
+                "subcategories": [ 
+
+                    { 
+
+                        "subcategory_id": -1 
+
+                    } 
+
+                ], 
+
+                "materiallines": [ 
+
+                    { 
+
+                        "line_externalid": 5, 
+
+                        "article_id": "7750048", 
+
+                        "wfxbomline_id": 5, 
+
+                        "bodytype": null, 
+
+                        "placement": null, 
+
+                        "colordep": "none", 
+
+                        "sizedep": "none", 
+
+                        "materialcolors": [], 
+
+                        "materialsizes": [], 
+
+                        "consumption": { 
+
+                            "qty": 0.003909, 
+
+                            "foritems": 1, 
+
+                            "uom": "KG" 
+
+                        }, 
+
+                        "wastagepercentage": 0.5, 
+
+                        "manfacturingbom_externalid": null, 
+
+                        "supplier_companycode": "77942", 
+
+                        "rate": { 
+
+                            "value": 75600, 
+
+                            "uom": "KG", 
+
+                            "currency_code": "VND" 
+
+                        }, 
+
+                        "priceinpurchaseuom": { 
+
+                            "value": 75600, 
+
+                            "uom": "KG" 
+
+                        }, 
+
+                        "othercost": null, 
+
+                        "purchaseofficer_userid": 598, 
+
+                        "deliveryterm_code": "DTD", 
+
+                        "destinations": null, 
+
+                        "shipmenttype": "Local", 
+
+                        "shipmentmode_code": null, 
+
+                        "supplier_ref": null, 
+
+                        "production_remarks": "", 
+
+                        "readyforprocessing": "true", 
+
+                        "AddaVariant": 0, 
+
+                        "parent_line_externalid": 0, 
+
+                        "parent_wfxbomline_id": 0, 
+
+                        "usedinprocess": [] 
+
+                    } 
+
+                ], 
+
+                "recipes": [], 
+
+                "additionalcosts": [], 
+
+                "productioncosts": [ 
+
+                    { 
+
+                        "productionprocess_id": "77500927", 
+
+                        "type": "Amount", 
+
+                        "currency_code": "USD", 
+
+                        "value": 1.5 
+
+                    }, 
+
+                    { 
+
+                        "productionprocess_id": "77500917", 
+
+                        "type": "Amount", 
+
+                        "currency_code": "USD", 
+
+                        "value": 2 
+
+                    }, 
+
+                    { 
+
+                        "productionprocess_id": "775005624", 
+
+                        "type": "Amount", 
+
+                        "currency_code": "USD", 
+
+                        "value": 3 
+
+                    }, 
+
+                    { 
+
+                        "productionprocess_id": "775001527", 
+
+                        "type": "Amount", 
+
+                        "currency_code": "USD", 
+
+                        "value": 4 
+
+                    } 
+
+                ], 
+
+                "sellingprice": [ 
+
+                    { 
+
+                        "value": 30.0 
+
+                    } 
+
+                ] 
+
+            } 
+
+        ] 
+
+    } 
+
+] 

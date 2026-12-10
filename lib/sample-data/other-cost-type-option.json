@@ -1,0 +1,42 @@
+[
+    {
+        "Id": "EDD75963-EB1C-F111-B83B-BB035D2FECBA",
+        "value": "amt",
+        "text": "Amt",
+        "SortOrder": 1,
+        "InsertedOrderID": 1,
+        "disable": false
+    },
+    {
+        "Id": "EED75963-EB1C-F111-B83B-BB035D2FECBA",
+        "value": "perOfValue",
+        "text": "% of Value",
+        "SortOrder": 2,
+        "InsertedOrderID": 2,
+        "disable": false
+    },
+    {
+        "Id": "EFD75963-EB1C-F111-B83B-BB035D2FECBA",
+        "value": "perOfRate",
+        "text": "% of Rate",
+        "SortOrder": 3,
+        "InsertedOrderID": 3,
+        "disable": false
+    },
+    {
+        "Id": "F0D75963-EB1C-F111-B83B-BB035D2FECBA",
+        "value": "perOfRunTot",
+        "text": "% on running total",
+        "SortOrder": 4,
+        "InsertedOrderID": 4,
+        "disable": false
+    },
+    {
+        "Id": "F1D75963-EB1C-F111-B83B-BB035D2FECBA",
+        "value": "valPerCons",
+        "text": "Value/Cons. UOM",
+        "SortOrder": 5,
+        "InsertedOrderID": 5,
+        "disable": false
+    }
+]

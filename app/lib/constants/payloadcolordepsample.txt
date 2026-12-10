@@ -1,0 +1,39 @@
+[{
+    "materialcolor_id": null,
+    "productcolors": [
+        {
+            "productcolor_id": "7750020357"
+        }
+    ]
+}]
+ 
+    [{
+        "materialsize_id": "77500862",
+        "productsizes": [
+            {
+                "productsize_id": "775002079" // TƯƠNG TỰ PRODUCTSIZE ID
+            },
+            {
+                "productsize_id": "775002080"
+            },
+            {
+                "productsize_id": "775002081"
+            },
+            {
+                "productsize_id": "775002082"
+            },
+            {
+                "productsize_id": "775002083"
+            }
+        ]
+    }]
+
+
+
+
+    {
+        "ColorID":7750055564,
+        "ColorCode":"GLADIOLUS",
+        "ColorName":"GLADIOLUS",
+        "InternalCostingId":"8419293C-494F-F111-B844-A47B8E1C37B2"
+    }
