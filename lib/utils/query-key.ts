@@ -8,7 +8,6 @@ const GET_COMPANY = ["get-company-options"];
 const GET_MATERIAL_TYPE = ["get-material-type-options"];
 const GET_UOM = ["get-uom-options"];
 const GET_CURRENCY = ["get-currency-options"];
-const PERMISSION_QUERY_KEY = ['permission-roles'];
 const USERS_OPTIONS_KEY = ['users-options'];
 const PRODUCT_GROUP = ['product-group-options'];
 const PRODUCT_SUB_CATEGORY = ['product-sub-category-options'];
@@ -46,8 +45,6 @@ const WFX_CODE_DEFINITIONS_BATCH = ["wfx-code-definitions-batch"];
 const WFX_CODE_DEFINITION_KEYS = ["wfx-code-definition-keys"];
 const CATALOG_PATH = ["catalog-path-options"];
 const SUPPLIER_CURRENCIES = ["supplier-currencies-options"];
-const PERMISSION_ROLES = ['permission-roles'];
-const PERMISSION_RESOURCES = ['permission-resources'];
 const ALL_USERS = ['all-users'];
 const GET_USER_GROUP = ['get-user-group-options'];
 const GET_CURRENCIES = ['get-currencies-options'];
@@ -57,7 +54,6 @@ const SUPPLIER_ACCOUNT_GROUPS = ['supplier-account-groups'];
     
 
 export const AllQueryKey = {
-    PERMISSION_RESOURCES,
     GET_CURRENCIES,
     ARTICLE_REQUESTS,
     BUYER_REQUESTS,
@@ -69,8 +65,6 @@ export const AllQueryKey = {
     GET_MATERIAL_TYPE,
     GET_UOM,
     GET_CURRENCY,
-    PERMISSION_QUERY_KEY,
-    PERMISSION_ROLES,
     USERS_OPTIONS_KEY,
     PRODUCT_GROUP,
     PRODUCT_SUB_CATEGORY,
