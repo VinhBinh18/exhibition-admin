@@ -2,7 +2,6 @@ import React from "react";
 import { cookies } from "next/headers";
 import { cn } from "@/lib/utils";
 import { ThemeProvider } from "next-themes";
-import { fontVariables } from "@/lib/fonts";
 import NextTopLoader from "nextjs-toploader";
 import { AuthProvider } from "@/components/auth-provider";
 import { QueryProvider } from "@/components/providers/query-provider";
@@ -48,9 +47,17 @@ export default async function RootLayout({
 
   return (
     <html lang="en" suppressHydrationWarning>
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@400;500;600&family=Overpass+Mono:wght@400;500;700&family=PT+Sans:wght@400;700&family=Poppins:wght@400;500;600&family=Roboto:wght@400;500;700&display=swap"
+          rel="stylesheet"
+        />
+      </head>
       <body
         suppressHydrationWarning
-        className={cn("bg-background group/layout font-sans", fontVariables)}
+        className={cn("bg-background group/layout font-sans")}
         {...bodyAttributes}>
         <ThemeProvider
           attribute="class"
