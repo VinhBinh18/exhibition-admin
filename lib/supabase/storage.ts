@@ -42,7 +42,9 @@ export const uploadEventImage = async (file: File, slot: "1" | "2") => {
 };
 
 export const removeStoragePaths = async (paths: Array<string | null | undefined>) => {
-  const unique = [...new Set(paths.filter((path): path is string => Boolean(path)))];
+  const unique = Array.from(
+    new Set(paths.filter((path): path is string => Boolean(path)))
+  );
   if (unique.length === 0) return;
   await supabaseAdmin().storage.from(STORAGE_BUCKET).remove(unique);
 };

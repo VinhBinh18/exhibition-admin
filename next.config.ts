@@ -7,6 +7,7 @@ config();
 const isProduction = process.env.NODE_ENV === "production";
 
 const nextConfig: NextConfig = {
+  output: "standalone",
   assetPrefix: isProduction ? process.env.DASHBOARD_BASE_URL : undefined,
   env: {
     // To use environment variables in the project without using the "NEXT_PUBLIC_" prefix
