@@ -165,7 +165,7 @@ export default function ClientsPage() {
                         });
                       }}
                     >
-                      Sửa
+                      Chỉnh sửa
                     </Button>
                     <Button type="button" size="sm" variant="destructive" onClick={() => void onDelete(row.id)}>
                       Xóa

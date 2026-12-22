@@ -15,12 +15,12 @@ import { ActiveThemeProvider } from "@/components/active-theme";
 import { DEFAULT_THEME } from "@/lib/themes";
 
 export const metadata: Metadata = {
-  title: 'Import Tool Dashboard',
-  description: 'Import Tool Management System Dashboard',
+  title: 'Exhibition Admin Dashboard',
+  description: 'Exhibition Admin Dashboard',
   icons: {
-    icon: '/logo.png',
-    shortcut: '/logo.png',
-    apple: '/logo.png',
+    icon: '/admin.jpg',
+    shortcut: '/admin.jpg',
+    apple: '/admin.jpg',
   },
 };
 

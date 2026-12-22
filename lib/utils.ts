@@ -31,7 +31,7 @@ export function generateMeta({
       canonical: `/dashboard${canonical}`
     },
     openGraph: {
-      images: [`/logo.png`]
+      images: [`/admin.jpg`]
     }
   };
 }
