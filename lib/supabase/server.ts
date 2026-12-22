@@ -12,3 +12,11 @@ export const supabaseAdmin = () => {
     auth: { persistSession: false, autoRefreshToken: false },
   });
 };
+
+export const supabaseActorId = () => {
+  const actorId = process.env.SUPABASE_SYSTEM_USER_ID?.trim();
+  if (!actorId) {
+    throw new Error("Thiếu SUPABASE_SYSTEM_USER_ID");
+  }
+  return actorId;
+};

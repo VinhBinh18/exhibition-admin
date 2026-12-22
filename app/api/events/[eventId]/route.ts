@@ -1,8 +1,9 @@
 import { NextRequest } from "next/server";
 
 import { errorResponse, successResponse } from "@/app/lib/api-response";
-import { supabaseAdmin } from "@/lib/supabase/server";
+import { supabaseActorId, supabaseAdmin } from "@/lib/supabase/server";
 import { dbError, readJson, textOf, toExhibitionEvent } from "@/lib/supabase/http";
+import { isEventImagePath, removeStoragePaths } from "@/lib/supabase/storage";
 
 type Context = { params: Promise<{ eventId: string }> };
 
@@ -43,12 +44,27 @@ export const PUT = async (req: NextRequest, { params }: Context) => {
       return errorResponse({ status: 400, message: "Body không hợp lệ" });
     }
 
+    const { data: current, error: currentError } = await supabaseAdmin()
+      .from("events")
+      .select("*")
+      .eq("id", eventId)
+      .eq("is_deleted", false)
+      .maybeSingle();
+
+    if (currentError) return dbError(currentError);
+    if (!current) {
+      return errorResponse({ status: 404, message: "Không tìm thấy sự kiện" });
+    }
+
     const patch: Record<string, string> = {};
     if (body.name !== undefined) patch.name = textOf(body.name);
     if (body.location !== undefined) patch.location = textOf(body.location);
     if (body.description !== undefined) patch.description = textOf(body.description);
     if (body.fromDate !== undefined) patch.from_date = textOf(body.fromDate);
     if (body.toDate !== undefined) patch.to_date = textOf(body.toDate);
+    if (body.image1Path !== undefined) patch.image_1_path = textOf(body.image1Path);
+    if (body.image2Path !== undefined) patch.image_2_path = textOf(body.image2Path);
+    patch.updated_by = supabaseActorId();
 
     if (
       (patch.from_date && !isDate(patch.from_date)) ||
@@ -58,6 +74,22 @@ export const PUT = async (req: NextRequest, { params }: Context) => {
         status: 400,
         message: "Khoảng ngày không hợp lệ",
         description: "Dùng định dạng YYYY-MM-DD.",
+      });
+    }
+
+    const nextImage1 = patch.image_1_path ?? String(current.image_1_path ?? "");
+    const nextImage2 = patch.image_2_path ?? String(current.image_2_path ?? "");
+    if (!isEventImagePath(nextImage1) || !isEventImagePath(nextImage2)) {
+      return errorResponse({
+        status: 400,
+        message: "Thiếu hình sự kiện",
+        description: "Mỗi sự kiện cần 2 ảnh. DB lưu path file trên Storage.",
+      });
+    }
+    if (nextImage1 === nextImage2) {
+      return errorResponse({
+        status: 400,
+        message: "Hai hình sự kiện phải khác nhau",
       });
     }
 
@@ -73,6 +105,16 @@ export const PUT = async (req: NextRequest, { params }: Context) => {
     if (!data) {
       return errorResponse({ status: 404, message: "Không tìm thấy sự kiện" });
     }
+
+    const stalePaths = [
+      patch.image_1_path && current.image_1_path !== patch.image_1_path
+        ? String(current.image_1_path || "")
+        : null,
+      patch.image_2_path && current.image_2_path !== patch.image_2_path
+        ? String(current.image_2_path || "")
+        : null,
+    ];
+    await removeStoragePaths(stalePaths);
 
     return successResponse({
       message: "Cập nhật sự kiện thành công",
@@ -94,13 +136,18 @@ export const DELETE = async (_req: NextRequest, { params }: Context) => {
       .update({ is_deleted: true })
       .eq("id", eventId)
       .eq("is_deleted", false)
-      .select("id")
+      .select("id, image_1_path, image_2_path")
       .maybeSingle();
 
     if (error) return dbError(error);
     if (!data) {
       return errorResponse({ status: 404, message: "Không tìm thấy sự kiện" });
     }
+
+    await removeStoragePaths([
+      data.image_1_path ? String(data.image_1_path) : null,
+      data.image_2_path ? String(data.image_2_path) : null,
+    ]);
 
     return successResponse({ message: "Đã xóa sự kiện" });
   } catch (error) {

@@ -1,7 +1,7 @@
 import { NextRequest } from "next/server";
 
 import { errorResponse, successResponse } from "@/app/lib/api-response";
-import { supabaseAdmin } from "@/lib/supabase/server";
+import { supabaseActorId, supabaseAdmin } from "@/lib/supabase/server";
 import {
   dbError,
   likeTerm,
@@ -10,6 +10,7 @@ import {
   textOf,
   toExhibitionEvent,
 } from "@/lib/supabase/http";
+import { isEventImagePath } from "@/lib/supabase/storage";
 
 const isDate = (value: string) => /^\d{4}-\d{2}-\d{2}$/.test(value);
 
@@ -61,11 +62,26 @@ export const POST = async (req: NextRequest) => {
     const fromDate = textOf(body.fromDate);
     const toDate = textOf(body.toDate);
     const description = textOf(body.description);
+    const image1Path = textOf(body.image1Path);
+    const image2Path = textOf(body.image2Path);
     if (!name || !location || !fromDate || !toDate || !description) {
       return errorResponse({
         status: 400,
         message: "Thiếu thông tin sự kiện",
         description: "Cần name, location, fromDate, toDate và description.",
+      });
+    }
+    if (!isEventImagePath(image1Path) || !isEventImagePath(image2Path)) {
+      return errorResponse({
+        status: 400,
+        message: "Thiếu hình sự kiện",
+        description: "Mỗi sự kiện cần 2 ảnh. DB lưu path file trên Storage.",
+      });
+    }
+    if (image1Path === image2Path) {
+      return errorResponse({
+        status: 400,
+        message: "Hai hình sự kiện phải khác nhau",
       });
     }
 
@@ -85,6 +101,10 @@ export const POST = async (req: NextRequest) => {
         from_date: fromDate,
         to_date: toDate,
         description,
+        image_1_path: image1Path,
+        image_2_path: image2Path,
+        created_by: supabaseActorId(),
+        updated_by: supabaseActorId(),
       })
       .select("*")
       .single();

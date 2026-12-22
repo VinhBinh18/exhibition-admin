@@ -1,6 +1,7 @@
 import { NextRequest } from "next/server";
 
 import { errorResponse } from "@/app/lib/api-response";
+import { publicImageUrl } from "@/lib/supabase/storage";
 import { ClientRecord, ExhibitionEventRecord } from "@/types/records";
 
 export const pageOf = (req: NextRequest) => {
@@ -69,16 +70,30 @@ export const toClient = (row: Record<string, unknown>): ClientRecord => ({
   isDeleted: Boolean(row.is_deleted),
 });
 
+const pathOf = (value: unknown) => {
+  const path = String(value ?? "").trim();
+  return path || null;
+};
+
 export const toExhibitionEvent = (
   row: Record<string, unknown>
-): ExhibitionEventRecord => ({
-  id: String(row.id),
-  name: String(row.name),
-  location: String(row.location),
-  fromDate: String(row.from_date),
-  toDate: String(row.to_date),
-  description: String(row.description),
-  createdAt: String(row.created_at),
-  updatedAt: String(row.updated_at),
-  isDeleted: Boolean(row.is_deleted),
-});
+): ExhibitionEventRecord => {
+  const image1Path = pathOf(row.image_1_path);
+  const image2Path = pathOf(row.image_2_path);
+
+  return {
+    id: String(row.id),
+    name: String(row.name),
+    location: String(row.location),
+    fromDate: String(row.from_date),
+    toDate: String(row.to_date),
+    description: String(row.description),
+    image1Path,
+    image2Path,
+    image1Url: publicImageUrl(image1Path),
+    image2Url: publicImageUrl(image2Path),
+    createdAt: String(row.created_at),
+    updatedAt: String(row.updated_at),
+    isDeleted: Boolean(row.is_deleted),
+  };
+};

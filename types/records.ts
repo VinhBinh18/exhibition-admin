@@ -17,6 +17,10 @@ export type ExhibitionEventRecord = {
   fromDate: string;
   toDate: string;
   description: string;
+  image1Path: string | null;
+  image2Path: string | null;
+  image1Url: string | null;
+  image2Url: string | null;
   createdAt: string;
   updatedAt: string;
   isDeleted: boolean;
