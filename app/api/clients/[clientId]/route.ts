@@ -2,7 +2,7 @@ import { NextRequest } from "next/server";
 
 import { errorResponse, successResponse } from "@/app/lib/api-response";
 import { normalizePhone } from "@/lib/supabase/phone";
-import { supabaseAdmin } from "@/lib/supabase/server";
+import { supabaseActorId, supabaseAdmin } from "@/lib/supabase/server";
 import { dbError, readJson, textOf, toClient } from "@/lib/supabase/http";
 
 type Context = { params: Promise<{ clientId: string }> };
@@ -58,6 +58,7 @@ export const PUT = async (req: NextRequest, { params }: Context) => {
       }
       patch.phone = phone;
     }
+    patch.updated_by = supabaseActorId();
 
     const { data, error } = await supabaseAdmin()
       .from("clients")

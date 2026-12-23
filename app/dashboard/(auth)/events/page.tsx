@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { zodResolver } from "@hookform/resolvers/zod";
+import { Loader2 } from "lucide-react";
 import { useForm } from "react-hook-form";
 import { toast } from "sonner";
 import { z } from "zod";
@@ -89,6 +90,7 @@ export default function EventsPage() {
   const [editingId, setEditingId] = useState<string | null>(null);
   const [submitError, setSubmitError] = useState("");
   const [loading, setLoading] = useState(false);
+  const [saving, setSaving] = useState(false);
   const image1InputRef = useRef<HTMLInputElement>(null);
   const image2InputRef = useRef<HTMLInputElement>(null);
 
@@ -173,7 +175,7 @@ export default function EventsPage() {
       return;
     }
 
-    setLoading(true);
+    setSaving(true);
     try {
       const image1Path = image1File
         ? await uploadEventImage(image1File, "1")
@@ -206,7 +208,7 @@ export default function EventsPage() {
     } catch (error) {
       toastApiFail(error instanceof Error ? error.message : "Không lưu được");
     } finally {
-      setLoading(false);
+      setSaving(false);
     }
   };
 
@@ -364,11 +366,12 @@ export default function EventsPage() {
           ) : null}
 
           <div className="flex gap-2 md:col-span-2">
-            <Button type="submit" disabled={loading} className="bg-[#08356c] text-white hover:bg-[#07233b]">
+            <Button type="submit" disabled={saving} className="bg-[#08356c] text-white hover:bg-[#07233b]">
+              {saving ? <Loader2 className="animate-spin" /> : null}
               {editingId ? "Cập nhật" : "Tạo mới"}
             </Button>
             {editingId ? (
-              <Button type="button" variant="outline" onClick={resetEditor}>
+              <Button type="button" variant="outline" onClick={resetEditor} disabled={saving}>
                 Hủy
               </Button>
             ) : null}

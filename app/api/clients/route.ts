@@ -2,7 +2,7 @@ import { NextRequest } from "next/server";
 
 import { errorResponse, successResponse } from "@/app/lib/api-response";
 import { normalizePhone } from "@/lib/supabase/phone";
-import { supabaseAdmin } from "@/lib/supabase/server";
+import { supabaseActorId, supabaseAdmin } from "@/lib/supabase/server";
 import {
   dbError,
   likeTerm,
@@ -76,6 +76,8 @@ export const POST = async (req: NextRequest) => {
         company_name: companyName,
         phone,
         description,
+        created_by: supabaseActorId(),
+        updated_by: supabaseActorId(),
       })
       .select("*")
       .single();
