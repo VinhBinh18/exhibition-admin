@@ -16,6 +16,9 @@ const extensionOf = (mime: string) => {
 
 export const isEventImagePath = (value: string) => EVENT_IMAGE_PATH.test(value);
 
+export const isOptionalEventImagePath = (value: string) =>
+  !value || isEventImagePath(value);
+
 export const publicImageUrl = (path: string | null | undefined) => {
   if (!path) return null;
   const base = process.env.SUPABASE_URL?.replace(/\/$/, "");

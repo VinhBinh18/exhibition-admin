@@ -10,7 +10,7 @@ import {
   textOf,
   toExhibitionEvent,
 } from "@/lib/supabase/http";
-import { isEventImagePath } from "@/lib/supabase/storage";
+import { isOptionalEventImagePath } from "@/lib/supabase/storage";
 
 const isDate = (value: string) => /^\d{4}-\d{2}-\d{2}$/.test(value);
 
@@ -71,14 +71,14 @@ export const POST = async (req: NextRequest) => {
         description: "Cần name, location, fromDate, toDate và description.",
       });
     }
-    if (!isEventImagePath(image1Path) || !isEventImagePath(image2Path)) {
+    if (!isOptionalEventImagePath(image1Path) || !isOptionalEventImagePath(image2Path)) {
       return errorResponse({
         status: 400,
-        message: "Thiếu hình sự kiện",
-        description: "Mỗi sự kiện cần 2 ảnh. DB lưu path file trên Storage.",
+        message: "Đường dẫn hình sự kiện không hợp lệ",
+        description: "DB lưu path file trên Storage.",
       });
     }
-    if (image1Path === image2Path) {
+    if (image1Path && image2Path && image1Path === image2Path) {
       return errorResponse({
         status: 400,
         message: "Hai hình sự kiện phải khác nhau",
@@ -101,8 +101,8 @@ export const POST = async (req: NextRequest) => {
         from_date: fromDate,
         to_date: toDate,
         description,
-        image_1_path: image1Path,
-        image_2_path: image2Path,
+        image_1_path: image1Path || null,
+        image_2_path: image2Path || null,
         created_by: supabaseActorId(),
         updated_by: supabaseActorId(),
       })

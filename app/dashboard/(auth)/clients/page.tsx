@@ -1,9 +1,12 @@
 "use client";
 
 import { FormEvent, useCallback, useEffect, useState } from "react";
+import { toast } from "sonner";
+
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
+import { apiMessage, readJsonSafe, toastApiFail } from "@/lib/notify-api";
 import type { ClientRecord } from "@/types/records";
 
 type ClientForm = {
@@ -33,7 +36,6 @@ export default function ClientsPage() {
   const [search, setSearch] = useState("");
   const [form, setForm] = useState<ClientForm>(emptyForm);
   const [editingId, setEditingId] = useState<string | null>(null);
-  const [message, setMessage] = useState("");
   const [loading, setLoading] = useState(false);
 
   const load = useCallback(async (name = "") => {
@@ -42,9 +44,9 @@ export default function ClientsPage() {
       const query = new URLSearchParams({ limit: "50", page: "1" });
       if (name) query.set("name", name);
       const response = await fetch(`/api/clients?${query.toString()}`);
-      const body = await response.json();
+      const body = await readJsonSafe(response);
       if (!response.ok) {
-        setMessage(body.message || "Không tải được danh sách khách hàng");
+        toastApiFail(apiMessage(body, "Không tải được danh sách khách hàng"));
         setRows([]);
         setTotal(0);
         return;
@@ -52,7 +54,10 @@ export default function ClientsPage() {
       const result = body.result as ListResult;
       setRows(result.data || []);
       setTotal(result.total || 0);
-      setMessage("");
+    } catch {
+      toastApiFail("Không tải được danh sách khách hàng");
+      setRows([]);
+      setTotal(0);
     } finally {
       setLoading(false);
     }
@@ -71,12 +76,17 @@ export default function ClientsPage() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(form),
       });
-      const body = await response.json();
-      setMessage(body.message || (response.ok ? "Đã lưu" : "Không lưu được"));
-      if (!response.ok) return;
+      const body = await readJsonSafe(response);
+      if (!response.ok) {
+        toastApiFail(apiMessage(body, "Không lưu được"));
+        return;
+      }
+      toast.success(apiMessage(body, "Đã lưu"));
       setForm(emptyForm);
       setEditingId(null);
       await load(search);
+    } catch {
+      toastApiFail("Không lưu được");
     } finally {
       setLoading(false);
     }
@@ -84,10 +94,18 @@ export default function ClientsPage() {
 
   const onDelete = async (id: string) => {
     if (!window.confirm("Xóa khách hàng này?")) return;
-    const response = await fetch(`/api/clients/${id}`, { method: "DELETE" });
-    const body = await response.json();
-    setMessage(body.message || (response.ok ? "Đã xóa" : "Không xóa được"));
-    if (response.ok) await load(search);
+    try {
+      const response = await fetch(`/api/clients/${id}`, { method: "DELETE" });
+      const body = await readJsonSafe(response);
+      if (!response.ok) {
+        toastApiFail(apiMessage(body, "Không xóa được"));
+        return;
+      }
+      toast.success(apiMessage(body, "Đã xóa"));
+      await load(search);
+    } catch {
+      toastApiFail("Không xóa được");
+    }
   };
 
   return (
@@ -125,8 +143,6 @@ export default function ClientsPage() {
         <Input placeholder="Tìm theo tên" value={search} onChange={(e) => setSearch(e.target.value)} />
         <Button type="submit" variant="outline">Tìm</Button>
       </form>
-
-      {message ? <p className="text-sm">{message}</p> : null}
 
       <div className="overflow-x-auto rounded-lg border">
         <table className="w-full text-sm">

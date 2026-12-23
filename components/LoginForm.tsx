@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { authLoginService, LoginRequest } from '@/lib/auth-login-service';
 import { useAuth } from '@/components/auth-provider';
+import { toast } from 'sonner';
 
 export function LoginForm({ noPermission = false }: { noPermission?: boolean }) {
   const router = useRouter();
@@ -63,6 +64,7 @@ export function LoginForm({ noPermission = false }: { noPermission?: boolean }) 
       const errorMessage =
         err instanceof Error ? err.message : 'Login failed. Please try again.';
       setError(errorMessage);
+      toast.error(errorMessage);
       console.error('Login error:', err);
     } finally {
       setIsLoading(false);

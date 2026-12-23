@@ -4,7 +4,6 @@ import { cookies } from "next/headers";
 import { SidebarInset, SidebarProvider } from "@/components/ui/sidebar";
 import Sidebar from "@/components/layout/sidebar";
 import Header from "@/components/layout/header";
-import { Toaster } from "@/components/ui/sonner";
 import ScrollToTopButton from "@/components/ui/scroll-to-top";
 
 export default async function AuthLayout({
@@ -26,7 +25,6 @@ export default async function AuthLayout({
           {children}
         </div>
         <ScrollToTopButton />
-        <Toaster position="top-center" expand visibleToasts={5} duration={10000} />
       </SidebarInset>
     </SidebarProvider>
   );

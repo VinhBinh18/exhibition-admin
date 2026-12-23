@@ -11,6 +11,7 @@ import type { Metadata } from 'next';
 import "./globals.css";
 
 import { Toaster } from "@/components/ui/toaster";
+import { Toaster as SonnerToaster } from "@/components/ui/sonner";
 import { ActiveThemeProvider } from "@/components/active-theme";
 import { DEFAULT_THEME } from "@/lib/themes";
 
@@ -72,6 +73,7 @@ export default async function RootLayout({
                 </LanguageProvider>
               </AuthProvider>
               <Toaster />
+              <SonnerToaster position="top-center" expand visibleToasts={5} duration={10000} />
               <NextTopLoader color="var(--primary)" showSpinner={false} height={2} shadow-sm="none" />
             </QueryProvider>
           </ActiveThemeProvider>
